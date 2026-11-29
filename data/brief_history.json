@@ -1542,14 +1542,21 @@
   },
   {
    "date": "2026-11-29",
-   "generated": "2026-11-29T09:25+08:00",
+   "generated": "2026-11-29T11:55+08:00",
    "ai": false,
    "items": [
     {
-     "text": "Alfa Romeo Plans Junior and New SUV for 2028",
+     "text": "物理人工智能在 2026 年實現商業化應用，擴展至工廠、物流和自動駕駛領域",
+     "category": "智駕",
+     "news_ids": [
+      "077e34e88d"
+     ]
+    },
+    {
+     "text": "Stellantis Expects First Annual Loss In Company History",
      "category": "Stellantis",
      "news_ids": [
-      "5c42300d34"
+      "101b22560b"
      ]
     },
     {
@@ -1557,13 +1564,6 @@
      "category": "車企動向",
      "news_ids": [
       "6a2b721e25"
-     ]
-    },
-    {
-     "text": "【廣州車展】火藥味拉滿：智駕、換電開始搶地盤，燃油車被逼到牆角？",
-     "category": "電池",
-     "news_ids": [
-      "e345ffe44f"
      ]
     }
    ]
