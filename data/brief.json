@@ -1,27 +1,27 @@
 {
- "date": "2026-11-28",
- "generated": "2026-11-28T12:56+08:00",
+ "date": "2026-11-29",
+ "generated": "2026-11-29T09:25+08:00",
  "ai": false,
  "items": [
   {
-   "text": "本田在陸連33月跌後力挽狂瀾 宣布2028年前將在陸推出11款新車型",
-   "category": "車企動向",
-   "news_ids": [
-    "2d8f1d740d"
-   ]
-  },
-  {
-   "text": "Stellantis plans more European factory stoppages, Bloomberg reports",
+   "text": "Alfa Romeo Plans Junior and New SUV for 2028",
    "category": "Stellantis",
    "news_ids": [
-    "741310ae0a"
+    "5c42300d34"
    ]
   },
   {
-   "text": "充電不夠快、直接換電池！Hyundai電動SUV支援換電技術",
+   "text": "Fortune雜誌—小米汽車出海，重新貼一張價簽",
+   "category": "車企動向",
+   "news_ids": [
+    "6a2b721e25"
+   ]
+  },
+  {
+   "text": "【廣州車展】火藥味拉滿：智駕、換電開始搶地盤，燃油車被逼到牆角？",
    "category": "電池",
    "news_ids": [
-    "642b62f1e7"
+    "e345ffe44f"
    ]
   }
  ]

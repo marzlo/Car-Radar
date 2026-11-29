@@ -1539,6 +1539,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "generated": "2026-11-29T09:25+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "Alfa Romeo Plans Junior and New SUV for 2028",
+     "category": "Stellantis",
+     "news_ids": [
+      "5c42300d34"
+     ]
+    },
+    {
+     "text": "Fortune雜誌—小米汽車出海，重新貼一張價簽",
+     "category": "車企動向",
+     "news_ids": [
+      "6a2b721e25"
+     ]
+    },
+    {
+     "text": "【廣州車展】火藥味拉滿：智駕、換電開始搶地盤，燃油車被逼到牆角？",
+     "category": "電池",
+     "news_ids": [
+      "e345ffe44f"
+     ]
+    }
+   ]
   }
  ]
 }
