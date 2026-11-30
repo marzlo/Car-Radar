@@ -1,27 +1,27 @@
 {
- "date": "2026-11-29",
- "generated": "2026-11-29T11:55+08:00",
+ "date": "2026-11-30",
+ "generated": "2026-11-30T10:02+08:00",
  "ai": false,
  "items": [
   {
-   "text": "物理人工智能在 2026 年實現商業化應用，擴展至工廠、物流和自動駕駛領域",
-   "category": "智駕",
+   "text": "不再只有透過設定導航去充電站才可啟動，特斯拉新版軟體加入手動電池預熱機能",
+   "category": "電池",
    "news_ids": [
-    "077e34e88d"
+    "4050cbfd97"
    ]
   },
   {
-   "text": "Stellantis Expects First Annual Loss In Company History",
-   "category": "Stellantis",
-   "news_ids": [
-    "101b22560b"
-   ]
-  },
-  {
-   "text": "Fortune雜誌—小米汽車出海，重新貼一張價簽",
+   "text": "BYD kicks off local assembly plans in Malaysia with Shark 6 pickup as first model",
    "category": "車企動向",
    "news_ids": [
-    "6a2b721e25"
+    "a2ad2f231d"
+   ]
+  },
+  {
+   "text": "Fiat 都會代步電動車開賣！Topolino 挑戰美國市場最便宜車款",
+   "category": "Stellantis",
+   "news_ids": [
+    "87b779853f"
    ]
   }
  ]
