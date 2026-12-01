@@ -1,27 +1,27 @@
 {
  "date": "2026-12-01",
- "generated": "2026-12-01T17:26+08:00",
+ "generated": "2026-12-01T20:08+08:00",
  "ai": false,
  "items": [
   {
-   "text": "XPeng Hits 60,041 Deliveries as NIO Reports 34,323 in November",
+   "text": "BYD NEV sales top 500,000 in November for first time this year as BEV sales hit record",
    "category": "車企動向",
    "news_ids": [
-    "92dbcb57f3"
+    "75bb853874"
    ]
   },
   {
-   "text": "Partnership with TRIWO: Opel to Continue Use of Dudenhofen Test Centre for Vehicle Development and Validation",
+   "text": "易控智駕(07687)12月1日斥資199.6萬港元回購3.43萬股 作者 智通財經",
+   "category": "智駕",
+   "news_ids": [
+    "083eb7e5fa"
+   ]
+  },
+  {
+   "text": "Leapmotor November Deliveries Hit Record 111,823 Units",
    "category": "Stellantis",
    "news_ids": [
-    "ef2afc628f"
-   ]
-  },
-  {
-   "text": "鴻海EV事業面臨考驗 關潤表態不放棄進軍日本乘用車",
-   "category": "供應鏈",
-   "news_ids": [
-    "f461fac5a7"
+    "c7ea5f43d8"
    ]
   }
  ]
