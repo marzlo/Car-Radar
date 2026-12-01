@@ -1595,6 +1595,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "generated": "2026-12-01T17:26+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "XPeng Hits 60,041 Deliveries as NIO Reports 34,323 in November",
+     "category": "車企動向",
+     "news_ids": [
+      "92dbcb57f3"
+     ]
+    },
+    {
+     "text": "Partnership with TRIWO: Opel to Continue Use of Dudenhofen Test Centre for Vehicle Development and Validation",
+     "category": "Stellantis",
+     "news_ids": [
+      "ef2afc628f"
+     ]
+    },
+    {
+     "text": "鴻海EV事業面臨考驗 關潤表態不放棄進軍日本乘用車",
+     "category": "供應鏈",
+     "news_ids": [
+      "f461fac5a7"
+     ]
+    }
+   ]
   }
  ]
 }

@@ -1,27 +1,27 @@
 {
- "date": "2026-11-30",
- "generated": "2026-11-30T12:30+08:00",
+ "date": "2026-12-01",
+ "generated": "2026-12-01T17:26+08:00",
  "ai": false,
  "items": [
   {
-   "text": "廣汽彈匣電池3.0 7層防護超耐撞，手榴彈也無懼",
-   "category": "電池",
-   "news_ids": [
-    "a4a0a4b791"
-   ]
-  },
-  {
-   "text": "MG明年起在中國大陸停產純燃油車！台灣MG：不影響新車導入規劃",
+   "text": "XPeng Hits 60,041 Deliveries as NIO Reports 34,323 in November",
    "category": "車企動向",
    "news_ids": [
-    "013e197796"
+    "92dbcb57f3"
    ]
   },
   {
-   "text": "特斯拉AI5晶片優先供應Optimus 傳台積電3奈米產能吃緊、車用導入延至2028年",
-   "category": "座艙・SDV",
+   "text": "Partnership with TRIWO: Opel to Continue Use of Dudenhofen Test Centre for Vehicle Development and Validation",
+   "category": "Stellantis",
    "news_ids": [
-    "bb9b495a03"
+    "ef2afc628f"
+   ]
+  },
+  {
+   "text": "鴻海EV事業面臨考驗 關潤表態不放棄進軍日本乘用車",
+   "category": "供應鏈",
+   "news_ids": [
+    "f461fac5a7"
    ]
   }
  ]
