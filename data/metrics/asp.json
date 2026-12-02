@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-03T00:16+08:00",
+ "updated": "2026-12-03T02:28+08:00",
  "fx_usd": {
   "USD": 1.0,
-  "CNY": 0.150387,
-  "HKD": 0.127608,
-  "JPY": 0.006217,
+  "CNY": 0.150385,
+  "HKD": 0.127605,
+  "JPY": 0.006218,
   "EUR": 1.084481,
-  "TWD": 0.030336,
+  "TWD": 0.030337,
   "KRW": 0.000754,
-  "SEK": 0.09679
+  "SEK": 0.096918
  },
  "companies": [
   {
@@ -136,7 +136,7 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://cnevpost.com/2026/07/01/byd-jun-2026-sales/",
      "del_note": "乘用+商用",
-     "asp_usd": 32253,
+     "asp_usd": 32252,
      "profit_usd": 1542
     },
     {
@@ -160,7 +160,7 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://cnevpost.com/2026/10/01/byd-sept-2026-sales/",
      "del_note": "乘用+商用",
-     "asp_usd": 25176,
+     "asp_usd": 25175,
      "profit_usd": 1693
     }
    ]
@@ -189,8 +189,8 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_2q_summary_en.pdf",
      "del_note": "TMC 合併銷售",
-     "asp_usd": 32455,
-     "profit_usd": 2201
+     "asp_usd": 32460,
+     "profit_usd": 2202
     },
     {
      "quarter": "2025Q4",
@@ -201,7 +201,7 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_3q_summary_en.pdf",
      "del_note": "由累計數推算",
-     "asp_usd": 33212,
+     "asp_usd": 33217,
      "profit_usd": 2940
     },
     {
@@ -213,7 +213,7 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_en.pdf",
      "del_note": "由累計數推算",
-     "asp_usd": 34155,
+     "asp_usd": 34161,
      "profit_usd": 1544
     },
     {
@@ -225,7 +225,7 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_1q_summary_en.pdf",
      "del_note": "TMC 合併銷售",
-     "asp_usd": 35110,
+     "asp_usd": 35115,
      "profit_usd": 2761
     },
     {
@@ -353,7 +353,7 @@
      "fin_source": "https://ir.mi.com/static-files/098acc43-1b58-4d1b-b375-9ea25f35477b",
      "del_source": "https://ir.mi.com/static-files/098acc43-1b58-4d1b-b375-9ea25f35477b",
      "del_note": "",
-     "asp_usd": 36947,
+     "asp_usd": 36946,
      "profit_usd": -5766
     },
     {
@@ -406,7 +406,7 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://www.sec.gov/Archives/edgar/data/1791706/000110465926026803/tm268559d1_ex99-1.htm",
      "del_note": "",
-     "asp_usd": 39631,
+     "asp_usd": 39630,
      "profit_usd": -610
     },
     {
@@ -471,7 +471,7 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://www.globenewswire.com/news-release/2025/11/25/3194110/0/en/NIO-Inc-Reports-Unaudited-Third-Quarter-2025-Financial-Results.html",
      "del_note": "含樂道、螢火蟲",
-     "asp_usd": 37642,
+     "asp_usd": 37641,
      "profit_usd": -6082
     },
     {
@@ -483,7 +483,7 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://ir.nio.com/news-releases/news-release-details/nio-inc-provides-december-fourth-quarter-and-full-year-2025/",
      "del_note": "含樂道、螢火蟲",
-     "asp_usd": 41752,
+     "asp_usd": 41751,
      "profit_usd": 973
     },
     {
@@ -495,7 +495,7 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://ir.nio.com/news-releases/news-release-details/nio-inc-reports-unaudited-second-quarter-2026-financial-results/",
      "del_note": "含樂道、螢火蟲",
-     "asp_usd": 46005,
+     "asp_usd": 46004,
      "profit_usd": -556
     },
     {
@@ -507,7 +507,7 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://ir.nio.com/news-releases/news-release-details/nio-inc-reports-unaudited-second-quarter-2026-financial-results/",
      "del_note": "含樂道、螢火蟲",
-     "asp_usd": 44892,
+     "asp_usd": 44891,
      "profit_usd": -485
     },
     {
@@ -560,7 +560,7 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://www.saicmotor.com/m/tzzgx/jbqk/xssj/63726.shtml",
      "del_note": "批發扣除上汽大眾、上汽通用",
-     "asp_usd": 31700,
+     "asp_usd": 31699,
      "profit_usd": 1362
     },
     {
@@ -572,7 +572,7 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/4/2/5F4D98B8E6F34E8DB8FE356923868D65.pdf",
      "del_note": "批發扣除上汽大眾、上汽通用",
-     "asp_usd": 31923,
+     "asp_usd": 31922,
      "profit_usd": 1385
     },
     {
@@ -777,7 +777,7 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=601238&id=11904586",
      "del_note": "自主品牌",
-     "asp_usd": 22870,
+     "asp_usd": 22869,
      "profit_usd": -2428
     },
     {
@@ -801,8 +801,8 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0702/2026070203447.pdf",
      "del_note": "自主品牌",
-     "asp_usd": 21985,
-     "profit_usd": -3435
+     "asp_usd": 21984,
+     "profit_usd": -3434
     },
     {
      "quarter": "2026Q3",
@@ -852,7 +852,7 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://cnevpost.com/2026/01/01/xpeng-deliveries-dec-2025/",
      "del_note": "",
-     "asp_usd": 28789,
+     "asp_usd": 28788,
      "profit_usd": -110
     },
     {
@@ -864,7 +864,7 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-announces-vehicle-delivery-results-march-and-first-4",
      "del_note": "",
-     "asp_usd": 31271,
+     "asp_usd": 31270,
      "profit_usd": -4620
     },
     {
@@ -876,7 +876,7 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://www.stocktitan.net/news/XPEV/xpeng-announces-vehicle-delivery-results-for-june-and-second-quarter-4ue5kb0he462.html",
      "del_note": "",
-     "asp_usd": 28745,
+     "asp_usd": 28744,
      "profit_usd": -1733
     },
     {
@@ -979,7 +979,7 @@
      "fin_source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0824/2026082400886.pdf",
      "del_source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0824/2026082400886.pdf",
      "del_note": "半年",
-     "asp_usd": 16076,
+     "asp_usd": 16075,
      "profit_usd": 54
     }
    ]
@@ -1256,8 +1256,8 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://mb.cision.com/Main/20685/4302907/3918401.pdf",
      "del_note": "批發",
-     "asp_usd": 47779,
-     "profit_usd": 864
+     "asp_usd": 47843,
+     "profit_usd": 865
     },
     {
      "quarter": "2026Q1",
@@ -1268,8 +1268,8 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://mb.cision.com/Main/20685/4341827/4065356.pdf",
      "del_note": "批發",
-     "asp_usd": 44968,
-     "profit_usd": 895
+     "asp_usd": 45027,
+     "profit_usd": 897
     },
     {
      "quarter": "2026Q2",
@@ -1280,8 +1280,8 @@
      "fin_source": "Yahoo Finance",
      "del_source": "https://mb.cision.com/Main/20685/4375596/4197338.pdf",
      "del_note": "批發",
-     "asp_usd": 44354,
-     "profit_usd": 374
+     "asp_usd": 44412,
+     "profit_usd": 375
     },
     {
      "quarter": "2026Q3",
@@ -1678,7 +1678,7 @@
      "fin_source": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/016/linkList/0/link/FYE202603_2Q_financial_result_e.pdf",
      "del_source": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/016/linkList/00/link/FYE202603_2Q_financial_presentation_e.pdf",
      "del_note": "合併銷量（不含中國合資）",
-     "asp_usd": 31740,
+     "asp_usd": 31746,
      "profit_usd": -399
     },
     {
@@ -1690,8 +1690,8 @@
      "fin_source": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/017/linkList/0/link/FYE202603_3Q_financial_result_e_1.pdf",
      "del_source": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/017/linkList/00/link/FYE202603_3Q_financial_presentation_e_1.pdf",
      "del_note": "合併銷量",
-     "asp_usd": 33105,
-     "profit_usd": -900
+     "asp_usd": 33110,
+     "profit_usd": -901
     },
     {
      "quarter": "2026Q1",
@@ -1702,8 +1702,8 @@
      "fin_source": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/018/linkList/01/link/FYE202603_4Q_financial_result_e_1.pdf",
      "del_source": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/018/linkList/03/link/FYE202603_4Q_financial_presentation_e_3.pdf",
      "del_note": "合併銷量",
-     "asp_usd": 32958,
-     "profit_usd": -10992
+     "asp_usd": 32963,
+     "profit_usd": -10993
     },
     {
      "quarter": "2026Q2",
@@ -1714,7 +1714,7 @@
      "fin_source": "https://global.honda/en/investors/library/financialresult/main/010/teaserItems3/015/linkList/0/link/FYE202703_1Q_financial_result_e.pdf",
      "del_source": "https://global.honda/en/investors/library/financialresult/main/010/teaserItems3/015/linkList/00/link/FYE202703_1Q_financial_presentation_e_1.pdf",
      "del_note": "合併銷量",
-     "asp_usd": 34063,
+     "asp_usd": 34069,
      "profit_usd": 1687
     }
    ]
@@ -1733,7 +1733,7 @@
      "fin_source": "https://www.nissan-global.com/EN/IR/FINANCIAL_RESULTS/ASSETS/DATA/2025/20252nd_financialresult_561_e.pdf",
      "del_source": "https://www.nissan-global.com/EN/IR/FINANCIAL_RESULTS/ASSETS/DATA/2025/20252nd_summary_821_e.pdf",
      "del_note": "合併批發（不含東風日產）",
-     "asp_usd": 27234,
+     "asp_usd": 27238,
      "profit_usd": -312
     },
     {
@@ -1745,7 +1745,7 @@
      "fin_source": "https://www.nissan-global.com/EN/IR/FINANCIAL_RESULTS/ASSETS/DATA/2025/20253rd_financialresult_059_e.pdf",
      "del_source": "https://www2.nissan-global.com/EN/IR/FINANCIAL_RESULTS/ASSETS/DATA/2025/20253rd_summary_449_e.pdf",
      "del_note": "合併批發",
-     "asp_usd": 28532,
+     "asp_usd": 28537,
      "profit_usd": -772
     },
     {
@@ -1757,7 +1757,7 @@
      "fin_source": "https://www.nissan-global.com/EN/IR/FINANCIAL_RESULTS/ASSETS/DATA/2025/20254th_financialresult_393_e.pdf",
      "del_source": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260513/20260512526663.pdf",
      "del_note": "合併批發",
-     "asp_usd": 29271,
+     "asp_usd": 29276,
      "profit_usd": -162
     },
     {
@@ -1769,7 +1769,7 @@
      "fin_source": "https://www.nissan-global.com/EN/IR/FINANCIAL_RESULTS/ASSETS/DATA/2026/20261st_financialresult_918_e.pdf",
      "del_source": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260803/20260803507334.pdf",
      "del_note": "合併批發",
-     "asp_usd": 30203,
+     "asp_usd": 30208,
      "profit_usd": -202
     }
    ]
@@ -1788,8 +1788,8 @@
      "fin_source": "https://www.globalsuzuki.com/ir/library/financialresults/pdf/2025/financial_presentation_2q.pdf",
      "del_source": "https://www.globalsuzuki.com/ir/library/financialresults/pdf/2025/financial_presentation_2q_s.pdf",
      "del_note": "全球汽車銷量（含 Maruti）",
-     "asp_usd": 10754,
-     "profit_usd": 952
+     "asp_usd": 10756,
+     "profit_usd": 953
     },
     {
      "quarter": "2025Q4",
@@ -1800,7 +1800,7 @@
      "fin_source": "https://www.globalsuzuki.com/ir/library/financialresults/pdf/2025/financial_presentation_3q.pdf",
      "del_source": "https://www.globalsuzuki.com/ir/library/financialresults/pdf/2025/financial_presentation_3q_s.pdf",
      "del_note": "",
-     "asp_usd": 10504,
+     "asp_usd": 10505,
      "profit_usd": 956
     },
     {
@@ -1812,7 +1812,7 @@
      "fin_source": "https://www.globalsuzuki.com/ir/library/financialresults/pdf/2025/financial_presentation.pdf",
      "del_source": "https://www.globalsuzuki.com/ir/library/financialresults/pdf/2025/financial_presentation_s.pdf",
      "del_note": "",
-     "asp_usd": 11071,
+     "asp_usd": 11072,
      "profit_usd": 1191
     },
     {
@@ -1824,7 +1824,7 @@
      "fin_source": "https://www.globalsuzuki.com/ir/library/financialresults/pdf/2026/financial_presentation_1q.pdf",
      "del_source": "https://www.globalsuzuki.com/ir/library/financialresults/pdf/2026/financial_presentation_1q_s.pdf",
      "del_note": "",
-     "asp_usd": 10685,
+     "asp_usd": 10687,
      "profit_usd": 931
     }
    ]

@@ -1626,28 +1626,28 @@
   },
   {
    "date": "2026-12-03",
-   "generated": "2026-12-03T00:16+08:00",
+   "generated": "2026-12-03T02:28+08:00",
    "ai": false,
    "items": [
     {
-     "text": "European Automakers' Group Elects Stellantis CEO Filosa",
-     "category": "Stellantis",
-     "news_ids": [
-      "77fc557421"
-     ]
-    },
-    {
-     "text": "德國汽車產業再傳噩耗福特百年工廠將停產2300人飯碗不保- 財經",
-     "category": "車企動向",
-     "news_ids": [
-      "8f5181f934"
-     ]
-    },
-    {
-     "text": "Government Expands Autonomous Driving and EV Tax Credits to Catch Up With Tesla",
+     "text": "美新創推衛星自動駕駛系統 運算速度號稱提速兩千倍防太空垃圾",
      "category": "智駕",
      "news_ids": [
-      "9858eecc61"
+      "397592c995"
+     ]
+    },
+    {
+     "text": "GM's Mary Barra is \"not going anywhere\"",
+     "category": "車企動向",
+     "news_ids": [
+      "cab153e26a"
+     ]
+    },
+    {
+     "text": "Motoring: Stellantis to take over the ACEA presidency from 1 January",
+     "category": "Stellantis",
+     "news_ids": [
+      "0dd8503f15"
      ]
     }
    ]
