@@ -1,27 +1,27 @@
 {
- "date": "2026-12-01",
- "generated": "2026-12-01T20:08+08:00",
+ "date": "2026-12-03",
+ "generated": "2026-12-03T00:16+08:00",
  "ai": false,
  "items": [
   {
-   "text": "BYD NEV sales top 500,000 in November for first time this year as BEV sales hit record",
-   "category": "車企動向",
-   "news_ids": [
-    "75bb853874"
-   ]
-  },
-  {
-   "text": "易控智駕(07687)12月1日斥資199.6萬港元回購3.43萬股 作者 智通財經",
-   "category": "智駕",
-   "news_ids": [
-    "083eb7e5fa"
-   ]
-  },
-  {
-   "text": "Leapmotor November Deliveries Hit Record 111,823 Units",
+   "text": "European Automakers' Group Elects Stellantis CEO Filosa",
    "category": "Stellantis",
    "news_ids": [
-    "c7ea5f43d8"
+    "77fc557421"
+   ]
+  },
+  {
+   "text": "德國汽車產業再傳噩耗福特百年工廠將停產2300人飯碗不保- 財經",
+   "category": "車企動向",
+   "news_ids": [
+    "8f5181f934"
+   ]
+  },
+  {
+   "text": "Government Expands Autonomous Driving and EV Tax Credits to Catch Up With Tesla",
+   "category": "智駕",
+   "news_ids": [
+    "9858eecc61"
    ]
   }
  ]

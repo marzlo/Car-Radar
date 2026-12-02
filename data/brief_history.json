@@ -1623,6 +1623,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "generated": "2026-12-03T00:16+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "European Automakers' Group Elects Stellantis CEO Filosa",
+     "category": "Stellantis",
+     "news_ids": [
+      "77fc557421"
+     ]
+    },
+    {
+     "text": "德國汽車產業再傳噩耗福特百年工廠將停產2300人飯碗不保- 財經",
+     "category": "車企動向",
+     "news_ids": [
+      "8f5181f934"
+     ]
+    },
+    {
+     "text": "Government Expands Autonomous Driving and EV Tax Credits to Catch Up With Tesla",
+     "category": "智駕",
+     "news_ids": [
+      "9858eecc61"
+     ]
+    }
+   ]
   }
  ]
 }
