@@ -1651,6 +1651,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "generated": "2026-12-04T04:36+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "高市游說無功法拒日韓車企享「歐製」補貼法部長：希望歐洲仍是歐洲豐田現代料受衝擊- 國際",
+     "category": "車企動向",
+     "news_ids": [
+      "a2144a063b"
+     ]
+    },
+    {
+     "text": "Stellantis Weighs Sharing Opel’s German Plant With a Chinese Carmaker",
+     "category": "Stellantis",
+     "news_ids": [
+      "be23a48c84"
+     ]
+    },
+    {
+     "text": "Toyota Could Walk Away From A Self-Driving Chip Its Suppliers Spent Millions Developing: Report",
+     "category": "智駕",
+     "news_ids": [
+      "a2fc110b93"
+     ]
+    }
+   ]
   }
  ]
 }

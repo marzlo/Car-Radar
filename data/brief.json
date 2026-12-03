@@ -1,27 +1,27 @@
 {
- "date": "2026-12-03",
- "generated": "2026-12-03T02:28+08:00",
+ "date": "2026-12-04",
+ "generated": "2026-12-04T04:36+08:00",
  "ai": false,
  "items": [
   {
-   "text": "美新創推衛星自動駕駛系統 運算速度號稱提速兩千倍防太空垃圾",
-   "category": "智駕",
-   "news_ids": [
-    "397592c995"
-   ]
-  },
-  {
-   "text": "GM's Mary Barra is \"not going anywhere\"",
+   "text": "高市游說無功法拒日韓車企享「歐製」補貼法部長：希望歐洲仍是歐洲豐田現代料受衝擊- 國際",
    "category": "車企動向",
    "news_ids": [
-    "cab153e26a"
+    "a2144a063b"
    ]
   },
   {
-   "text": "Motoring: Stellantis to take over the ACEA presidency from 1 January",
+   "text": "Stellantis Weighs Sharing Opel’s German Plant With a Chinese Carmaker",
    "category": "Stellantis",
    "news_ids": [
-    "0dd8503f15"
+    "be23a48c84"
+   ]
+  },
+  {
+   "text": "Toyota Could Walk Away From A Self-Driving Chip Its Suppliers Spent Millions Developing: Report",
+   "category": "智駕",
+   "news_ids": [
+    "a2fc110b93"
    ]
   }
  ]
