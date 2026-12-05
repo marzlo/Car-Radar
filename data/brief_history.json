@@ -1679,6 +1679,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "generated": "2026-12-05T10:32+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "浙江：扶優扶強骨幹整車企業，支持吉利、零跑等頭部企業鞏固技術、品牌和市場優勢，打造具有國際競爭力的整車企業",
+     "category": "Stellantis",
+     "news_ids": [
+      "fd2feb66c3"
+     ]
+    },
+    {
+     "text": "特斯拉輔助駕駛獲批推送升級，中國汽車技術路線多元競合| 汽車",
+     "category": "智駕",
+     "news_ids": [
+      "cfec3be1ff"
+     ]
+    },
+    {
+     "text": "2027 Toyota Mirai Already Has A $35,000 Discount",
+     "category": "車企動向",
+     "news_ids": [
+      "81f435285e"
+     ]
+    }
+   ]
   }
  ]
 }
