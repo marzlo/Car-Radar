@@ -1682,28 +1682,28 @@
   },
   {
    "date": "2026-12-05",
-   "generated": "2026-12-05T10:32+08:00",
+   "generated": "2026-12-05T12:42+08:00",
    "ai": false,
    "items": [
     {
-     "text": "浙江：扶優扶強骨幹整車企業，支持吉利、零跑等頭部企業鞏固技術、品牌和市場優勢，打造具有國際競爭力的整車企業",
-     "category": "Stellantis",
-     "news_ids": [
-      "fd2feb66c3"
-     ]
-    },
-    {
-     "text": "特斯拉輔助駕駛獲批推送升級，中國汽車技術路線多元競合| 汽車",
+     "text": "巴克萊：特斯拉FSD料12月15日獲歐盟全境批准",
      "category": "智駕",
      "news_ids": [
-      "cfec3be1ff"
+      "ab3b5f9f7e"
      ]
     },
     {
-     "text": "2027 Toyota Mirai Already Has A $35,000 Discount",
+     "text": "New Charger SRT NASCAR leads Dodge resurgence. Here it is",
+     "category": "Stellantis",
+     "news_ids": [
+      "374e510934"
+     ]
+    },
+    {
+     "text": "馬斯克揭特斯拉長期營收藍圖！Optimus占比上看80%、汽車業務僅剩5%",
      "category": "車企動向",
      "news_ids": [
-      "81f435285e"
+      "c6e8b74a1d"
      ]
     }
    ]
