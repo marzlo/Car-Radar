@@ -1,27 +1,27 @@
 {
  "date": "2026-12-06",
- "generated": "2026-12-06T09:47+08:00",
+ "generated": "2026-12-06T12:15+08:00",
  "ai": false,
  "items": [
   {
-   "text": "Rugged and Boxy Fiat Grizzly and Fastback Get the Sporty Abarth Treatment, Though Only Virtually",
+   "text": "CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps to 57.1% in January-October",
+   "category": "電池",
+   "news_ids": [
+    "c7dfdb26e5"
+   ]
+  },
+  {
+   "text": "Stellantis Launches Hellephant C170 Direct Connection Package",
    "category": "Stellantis",
    "news_ids": [
-    "a02b8ac730"
+    "9d385878ff"
    ]
   },
   {
-   "text": "《上週上市外資持股增加率前15名2-1》電動車",
+   "text": "Toyota bZ4X 純電休旅 限時好禮四重送！",
    "category": "車企動向",
    "news_ids": [
-    "080354a62f"
-   ]
-  },
-  {
-   "text": "特斯拉FSD中國開放！6.4萬人民幣「雙手要握方向盤」台灣還在等",
-   "category": "智駕",
-   "news_ids": [
-    "ae4ed9837e"
+    "33439e81bc"
    ]
   }
  ]
