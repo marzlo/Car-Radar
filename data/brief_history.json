@@ -1707,6 +1707,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "generated": "2026-12-06T09:47+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "Rugged and Boxy Fiat Grizzly and Fastback Get the Sporty Abarth Treatment, Though Only Virtually",
+     "category": "Stellantis",
+     "news_ids": [
+      "a02b8ac730"
+     ]
+    },
+    {
+     "text": "《上週上市外資持股增加率前15名2-1》電動車",
+     "category": "車企動向",
+     "news_ids": [
+      "080354a62f"
+     ]
+    },
+    {
+     "text": "特斯拉FSD中國開放！6.4萬人民幣「雙手要握方向盤」台灣還在等",
+     "category": "智駕",
+     "news_ids": [
+      "ae4ed9837e"
+     ]
+    }
+   ]
   }
  ]
 }
