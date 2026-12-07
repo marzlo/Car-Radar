@@ -1,27 +1,27 @@
 {
- "date": "2026-12-06",
- "generated": "2026-12-06T12:15+08:00",
+ "date": "2026-12-07",
+ "generated": "2026-12-07T09:56+08:00",
  "ai": false,
  "items": [
   {
-   "text": "CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps to 57.1% in January-October",
-   "category": "電池",
-   "news_ids": [
-    "c7dfdb26e5"
-   ]
-  },
-  {
-   "text": "Stellantis Launches Hellephant C170 Direct Connection Package",
+   "text": "Jeep聯名漫威推特仕車！紅黑雙色搭4大英雄標誌 全球僅400輛",
    "category": "Stellantis",
    "news_ids": [
-    "9d385878ff"
+    "0de692d8d1"
    ]
   },
   {
-   "text": "Toyota bZ4X 純電休旅 限時好禮四重送！",
-   "category": "車企動向",
+   "text": "鴻海、三菱Fuso電動巴士最快2027年公開 - 頭條新聞 - 新聞",
+   "category": "供應鏈",
    "news_ids": [
-    "33439e81bc"
+    "ec385d23ca"
+   ]
+  },
+  {
+   "text": "特斯拉FSD入華，自動駕駛“最後一米“誰來補能？摯達科技(02650)機器人團隊歷經十年研發迎來自動充電產業爆發窗口期",
+   "category": "電池",
+   "news_ids": [
+    "6357cb4229"
    ]
   }
  ]
