@@ -1766,28 +1766,28 @@
   },
   {
    "date": "2026-12-08",
-   "generated": "2026-12-08T14:47+08:00",
+   "generated": "2026-12-08T16:32+08:00",
    "ai": false,
    "items": [
     {
-     "text": "車用晶片大漲！和泰車擬全面調漲TOYOTA新車售價",
+     "text": "台灣製Toyota Noah與Voxy再捕獲！網嘆「看得到買不到」、日媒曝大改款動向",
+     "category": "車企動向",
+     "news_ids": [
+      "a33ce5e815"
+     ]
+    },
+    {
+     "text": "SOP: integrating ADAS, AI and connected vehicle systems",
+     "category": "智駕",
+     "news_ids": [
+      "ec5a9e240e"
+     ]
+    },
+    {
+     "text": "AI資料中心搶光產能 汽車業憂恐再迎晶片荒",
      "category": "座艙・SDV",
      "news_ids": [
-      "80947b5350"
-     ]
-    },
-    {
-     "text": "零跑撐起了年銷100萬",
-     "category": "Stellantis",
-     "news_ids": [
-      "b06fbe0ada"
-     ]
-    },
-    {
-     "text": "歐盟擬推本土製造新法惹議 土耳其與車廠聯手爭取納入供應鏈",
-     "category": "供應鏈",
-     "news_ids": [
-      "76611f3386"
+      "4cfb32db82"
      ]
     }
    ]
