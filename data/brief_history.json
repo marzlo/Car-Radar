@@ -1791,6 +1791,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "generated": "2026-12-09T12:53+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "國際財經：美加傳接近就汽車關稅達成妥協，擬設配額享較低稅率避免稅率翻倍",
+     "category": "供應鏈",
+     "news_ids": [
+      "ff0096eb31"
+     ]
+    },
+    {
+     "text": "晶片管制收緊， 汽車智駕可能成為第一批受害者| 科技",
+     "category": "智駕",
+     "news_ids": [
+      "d29d396205"
+     ]
+    },
+    {
+     "text": "Detroit Free Press. . Stellantis shareholders defended CEO Antonio Filosa after a Peugeot family heir called for change. Peugeot merged with FCA to form Stellantis in 2021.",
+     "category": "Stellantis",
+     "news_ids": [
+      "4c4435ac23"
+     ]
+    }
+   ]
   }
  ]
 }
