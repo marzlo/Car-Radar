@@ -1,27 +1,27 @@
 {
- "date": "2026-12-09",
- "generated": "2026-12-09T15:54+08:00",
+ "date": "2026-12-10",
+ "generated": "2026-12-10T16:54+08:00",
  "ai": false,
  "items": [
   {
-   "text": "四驅電控加持殺進日本前七！台灣保時捷攜手臺大賽車隊發表Epsilon 7，締造隊史最佳國際戰績",
-   "category": "車企動向",
-   "news_ids": [
-    "bd0c0a67d4"
-   ]
-  },
-  {
-   "text": "中國零跑T03稱霸義大利電動車市場，銷量達特斯拉Model Y四倍",
-   "category": "Stellantis",
-   "news_ids": [
-    "6d280518fa"
-   ]
-  },
-  {
-   "text": "（影）中國經濟寒冬蔓延！奧迪給N＋4大裁員、多地工廠停產爆欠薪潮| 中國",
+   "text": "首次突破千萬輛 中國汽車1至11月出口量年增62.4%",
    "category": "供應鏈",
    "news_ids": [
-    "2e001a40e0"
+    "8b5f28aa79"
+   ]
+  },
+  {
+   "text": "【百強透視】特斯拉祭出殺手鐧，港股智駕產業鏈集體走高",
+   "category": "智駕",
+   "news_ids": [
+    "ca2abc0cf1"
+   ]
+  },
+  {
+   "text": "Turkish automaker Tofas signs 670 million euro SUV deal with Stellantis, shares jump",
+   "category": "Stellantis",
+   "news_ids": [
+    "a31cb6d2d1"
    ]
   }
  ]

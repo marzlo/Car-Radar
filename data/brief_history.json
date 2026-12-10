@@ -1819,6 +1819,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "generated": "2026-12-10T16:54+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "首次突破千萬輛 中國汽車1至11月出口量年增62.4%",
+     "category": "供應鏈",
+     "news_ids": [
+      "8b5f28aa79"
+     ]
+    },
+    {
+     "text": "【百強透視】特斯拉祭出殺手鐧，港股智駕產業鏈集體走高",
+     "category": "智駕",
+     "news_ids": [
+      "ca2abc0cf1"
+     ]
+    },
+    {
+     "text": "Turkish automaker Tofas signs 670 million euro SUV deal with Stellantis, shares jump",
+     "category": "Stellantis",
+     "news_ids": [
+      "a31cb6d2d1"
+     ]
+    }
+   ]
   }
  ]
 }
