@@ -1847,6 +1847,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "generated": "2026-12-11T18:25+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "Mercedes-Benz 推「12月限時專屬購車優惠」 12 月底前交車領牌即享零關稅優惠搭配0 利率分期、延長保固",
+     "category": "供應鏈",
+     "news_ids": [
+      "bec14df2fd"
+     ]
+    },
+    {
+     "text": "Stellantis And Chinese Automaker Might Directly Partner In Germany: Report",
+     "category": "Stellantis",
+     "news_ids": [
+      "90eec22adf"
+     ]
+    },
+    {
+     "text": "The Most Expensive Tesla Model Y Just Got Even More Expensive",
+     "category": "車企動向",
+     "news_ids": [
+      "d9905fb7be"
+     ]
+    }
+   ]
   }
  ]
 }

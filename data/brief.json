@@ -1,27 +1,27 @@
 {
- "date": "2026-12-10",
- "generated": "2026-12-10T19:31+08:00",
+ "date": "2026-12-11",
+ "generated": "2026-12-11T18:25+08:00",
  "ai": false,
  "items": [
   {
-   "text": "特斯拉將於周四在邁阿密啟動Cybercab無人駕駛服務",
-   "category": "車企動向",
+   "text": "Mercedes-Benz 推「12月限時專屬購車優惠」 12 月底前交車領牌即享零關稅優惠搭配0 利率分期、延長保固",
+   "category": "供應鏈",
    "news_ids": [
-    "b5e626f026"
+    "bec14df2fd"
    ]
   },
   {
-   "text": "Stellantis in talks to bring some Marelli assets back in-house",
+   "text": "Stellantis And Chinese Automaker Might Directly Partner In Germany: Report",
    "category": "Stellantis",
    "news_ids": [
-    "d04f94c516"
+    "90eec22adf"
    ]
   },
   {
-   "text": "Volvo doubles battery capacity, cuts engine output to make new XC60, XC90 PHEVs work like EVs",
-   "category": "電池",
+   "text": "The Most Expensive Tesla Model Y Just Got Even More Expensive",
+   "category": "車企動向",
    "news_ids": [
-    "66ad08dc16"
+    "d9905fb7be"
    ]
   }
  ]
