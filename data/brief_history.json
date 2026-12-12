@@ -1875,6 +1875,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "generated": "2026-12-12T18:36+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "Carney’s Government Buys Itself Time With Stellantis Deal",
+     "category": "Stellantis",
+     "news_ids": [
+      "251bc8895a"
+     ]
+    },
+    {
+     "text": "我試用了Rivian挑戰特斯拉全自動駕駛的系統 我會選特斯拉但Rivian的進展令人印象深刻",
+     "category": "智駕",
+     "news_ids": [
+      "5388f508a2"
+     ]
+    },
+    {
+     "text": "陸電動車恐再遇關稅壁壘 英國傳擬提高進口關稅",
+     "category": "供應鏈",
+     "news_ids": [
+      "7ac85ec70e"
+     ]
+    }
+   ]
   }
  ]
 }

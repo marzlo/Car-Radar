@@ -1,27 +1,27 @@
 {
- "date": "2026-12-11",
- "generated": "2026-12-11T20:18+08:00",
+ "date": "2026-12-12",
+ "generated": "2026-12-12T18:36+08:00",
  "ai": false,
  "items": [
   {
-   "text": "Stellantis year-end inventory push squeezes U.S. dealers",
+   "text": "Carney’s Government Buys Itself Time With Stellantis Deal",
    "category": "Stellantis",
    "news_ids": [
-    "581bd602e2"
+    "251bc8895a"
    ]
   },
   {
-   "text": "Nio Firefly unveils new 'glow rod' edition limited to only 3 units",
-   "category": "車企動向",
-   "news_ids": [
-    "7819a45eed"
-   ]
-  },
-  {
-   "text": "易控智駕(07687)12月11日斥資約67.02萬港元回購1.1萬股 作者 智通財經",
+   "text": "我試用了Rivian挑戰特斯拉全自動駕駛的系統 我會選特斯拉但Rivian的進展令人印象深刻",
    "category": "智駕",
    "news_ids": [
-    "91b222f24e"
+    "5388f508a2"
+   ]
+  },
+  {
+   "text": "陸電動車恐再遇關稅壁壘 英國傳擬提高進口關稅",
+   "category": "供應鏈",
+   "news_ids": [
+    "7ac85ec70e"
    ]
   }
  ]
