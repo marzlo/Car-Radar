@@ -1903,6 +1903,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "generated": "2026-12-13T16:44+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "零跑T03 Leapmotor T03 奪義大利電動車銷冠！銷量近特斯拉Model Y 4 倍，中國品牌4 年衝15%！",
+     "category": "Stellantis",
+     "news_ids": [
+      "0d7fe922e3"
+     ]
+    },
+    {
+     "text": "愛玩車／重大突破！Rivian推出免手持輔助駕駛",
+     "category": "智駕",
+     "news_ids": [
+      "7c6ab8c8d5"
+     ]
+    },
+    {
+     "text": "德國車評人試駕理想L8感觸落淚 途經福特百年工廠引發產業反思",
+     "category": "車企動向",
+     "news_ids": [
+      "44ff401f72"
+     ]
+    }
+   ]
   }
  ]
 }
