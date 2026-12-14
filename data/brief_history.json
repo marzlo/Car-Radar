@@ -1931,6 +1931,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "generated": "2026-12-14T17:00+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "恩智浦無軟件電池包方案首次在新能源汽車行業量產落地",
+     "category": "電池",
+     "news_ids": [
+      "a88b9c47c9"
+     ]
+    },
+    {
+     "text": "German Stellantis dealers under pressure due to falling residual values",
+     "category": "Stellantis",
+     "news_ids": [
+      "a631385458"
+     ]
+    },
+    {
+     "text": "易控智駕(07687.HK)截至2026年12月11日已回購83.82萬股H股",
+     "category": "智駕",
+     "news_ids": [
+      "1d7297e197"
+     ]
+    }
+   ]
   }
  ]
 }

@@ -1,27 +1,27 @@
 {
- "date": "2026-12-13",
- "generated": "2026-12-13T18:15+08:00",
+ "date": "2026-12-14",
+ "generated": "2026-12-14T17:00+08:00",
  "ai": false,
  "items": [
   {
-   "text": "Editorial: Stellantis deal exposes Ottawa’s incoherence",
+   "text": "恩智浦無軟件電池包方案首次在新能源汽車行業量產落地",
+   "category": "電池",
+   "news_ids": [
+    "a88b9c47c9"
+   ]
+  },
+  {
+   "text": "German Stellantis dealers under pressure due to falling residual values",
    "category": "Stellantis",
    "news_ids": [
-    "eb53367b17"
+    "a631385458"
    ]
   },
   {
-   "text": "愛玩車／重大突破！Rivian推出免手持輔助駕駛",
+   "text": "易控智駕(07687.HK)截至2026年12月11日已回購83.82萬股H股",
    "category": "智駕",
    "news_ids": [
-    "7c6ab8c8d5"
-   ]
-  },
-  {
-   "text": "德國車評人試駕理想L8感觸落淚 途經福特百年工廠引發產業反思",
-   "category": "車企動向",
-   "news_ids": [
-    "44ff401f72"
+    "1d7297e197"
    ]
   }
  ]
