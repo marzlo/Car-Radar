@@ -1,27 +1,27 @@
 {
- "date": "2026-12-14",
- "generated": "2026-12-14T18:58+08:00",
+ "date": "2026-12-15",
+ "generated": "2026-12-15T23:00+08:00",
  "ai": false,
  "items": [
   {
-   "text": "易控智駕(07687)12月14日斥資約155.39萬港元回購2.53萬股 作者 智通財經",
+   "text": "美國汽車工人聯合會（UAW）就Stellantis計劃暫停工廠運營發表聲明稱，Stella",
+   "category": "Stellantis",
+   "news_ids": [
+    "a1b6d64c68"
+   ]
+  },
+  {
+   "text": "高通完成收購自動駕駛技術公司aiMotive 擴充Snapdragon Ride技術組合",
    "category": "智駕",
    "news_ids": [
-    "436d3ec20b"
+    "ea39445dfd"
    ]
   },
   {
-   "text": "Tesla Model 3 And Model Y Score Worst In Germany’s Rigorous TÜV Inspection",
+   "text": "【即時新聞】特斯拉(TSLA)自駕軟體獲歐盟成員國力挺，盤前股價上漲逾2%！",
    "category": "車企動向",
    "news_ids": [
-    "d3d0955af5"
-   ]
-  },
-  {
-   "text": "Hyundai plans €820 million investment in Czech factory to produce the next generation of electric vehicles",
-   "category": "供應鏈",
-   "news_ids": [
-    "9d06691f8a"
+    "4f70b66a0f"
    ]
   }
  ]
