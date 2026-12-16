@@ -1990,28 +1990,28 @@
   },
   {
    "date": "2026-12-16",
-   "generated": "2026-12-16T01:00+08:00",
+   "generated": "2026-12-16T17:14+08:00",
    "ai": false,
    "items": [
     {
-     "text": "Stellantis to Start 2027 with a Whimper as the Automaker Idles All North American Production",
-     "category": "Stellantis",
-     "news_ids": [
-      "eb9e6a4739"
-     ]
-    },
-    {
-     "text": "【即時新聞】Kodiak AI(KDK)推IKEA無人駕駛服務，自動駕駛里程碑帶動股價大漲逾13%！-川爺講美股",
-     "category": "智駕",
-     "news_ids": [
-      "4b158f7576"
-     ]
-    },
-    {
-     "text": "通用汽車換總裁 安德森接掌整車開發與採購",
+     "text": "GM reshuffles top brass, names Reuss vice chair and Anderson president",
      "category": "車企動向",
      "news_ids": [
-      "35d37d4b74"
+      "4330b14b60"
+     ]
+    },
+    {
+     "text": "Stellantis to pause production at nine North American plants in Q1 to reduce dealer inventory",
+     "category": "Stellantis",
+     "news_ids": [
+      "b16c182b93"
+     ]
+    },
+    {
+     "text": "澎湖縣政府提供公寓大廈電動車充電設備設置指引 協助住戶安心充電更便利",
+     "category": "電池",
+     "news_ids": [
+      "4508616fb6"
      ]
     }
    ]
