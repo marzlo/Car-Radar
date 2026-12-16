@@ -1990,9 +1990,16 @@
   },
   {
    "date": "2026-12-16",
-   "generated": "2026-12-16T17:14+08:00",
+   "generated": "2026-12-16T18:17+08:00",
    "ai": false,
    "items": [
+    {
+     "text": "澎湖縣政府推出電動車充電設備設置指引 便利公寓住戶充電",
+     "category": "電池",
+     "news_ids": [
+      "761f9954b8"
+     ]
+    },
     {
      "text": "GM reshuffles top brass, names Reuss vice chair and Anderson president",
      "category": "車企動向",
@@ -2005,13 +2012,6 @@
      "category": "Stellantis",
      "news_ids": [
       "b16c182b93"
-     ]
-    },
-    {
-     "text": "澎湖縣政府提供公寓大廈電動車充電設備設置指引 協助住戶安心充電更便利",
-     "category": "電池",
-     "news_ids": [
-      "4508616fb6"
      ]
     }
    ]
