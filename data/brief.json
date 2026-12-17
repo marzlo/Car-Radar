@@ -1,27 +1,27 @@
 {
- "date": "2026-12-17",
- "generated": "2026-12-17T11:30+08:00",
+ "date": "2026-12-18",
+ "generated": "2026-12-18T07:42+08:00",
  "ai": false,
  "items": [
   {
-   "text": "鴻海插旗波蘭電動車市場 212億元投資案明年Q2完成",
-   "category": "供應鏈",
+   "text": "福特新世代系統搭載自研 AI 模型，L2+ 功能下放平價車型",
+   "category": "車企動向",
    "news_ids": [
-    "7fb669f50f"
+    "9741af9958"
    ]
   },
   {
-   "text": "Jeep® 迎接《復仇者聯盟：末日崛起》年度電影盛事",
+   "text": "Leo Michael cartoon: Stellantis wants dealers to take more inventory",
    "category": "Stellantis",
    "news_ids": [
-    "b2ed26792b"
+    "0b5d2e2c89"
    ]
   },
   {
-   "text": "差別只在營運成本，馬斯克：搭載 AI4 硬體的特斯拉電動車都能成為 Robotaxi",
-   "category": "智駕",
+   "text": "Wawa now offers EV charging at 1 in 4 stores",
+   "category": "電池",
    "news_ids": [
-    "55170eb20e"
+    "90af09d64e"
    ]
   }
  ]

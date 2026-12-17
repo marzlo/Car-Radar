@@ -2043,6 +2043,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "generated": "2026-12-18T07:42+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "福特新世代系統搭載自研 AI 模型，L2+ 功能下放平價車型",
+     "category": "車企動向",
+     "news_ids": [
+      "9741af9958"
+     ]
+    },
+    {
+     "text": "Leo Michael cartoon: Stellantis wants dealers to take more inventory",
+     "category": "Stellantis",
+     "news_ids": [
+      "0b5d2e2c89"
+     ]
+    },
+    {
+     "text": "Wawa now offers EV charging at 1 in 4 stores",
+     "category": "電池",
+     "news_ids": [
+      "90af09d64e"
+     ]
+    }
+   ]
   }
  ]
 }
