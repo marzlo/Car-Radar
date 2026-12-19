@@ -2074,28 +2074,28 @@
   },
   {
    "date": "2026-12-19",
-   "generated": "2026-12-19T07:45+08:00",
+   "generated": "2026-12-19T10:36+08:00",
    "ai": false,
    "items": [
+    {
+     "text": "澎湖縣政府提供公寓大廈電動車充電設備設置指引 協助住戶安心充電更便利",
+     "category": "電池",
+     "news_ids": [
+      "4508616fb6"
+     ]
+    },
+    {
+     "text": "Ford, GM stocks rise, Stellantis shares slump for week ending Dec. 18",
+     "category": "Stellantis",
+     "news_ids": [
+      "025f278928"
+     ]
+    },
     {
      "text": "據悉Waymo遊説紐約重啟自動駕駛出租車落地計劃美股US Stocks Quote - 外圍新聞內容Golbal News Content",
      "category": "智駕",
      "news_ids": [
       "01d6f7374f"
-     ]
-    },
-    {
-     "text": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
-     "category": "電池",
-     "news_ids": [
-      "4b3e7cc7cd"
-     ]
-    },
-    {
-     "text": "Why Everyone Is Acting Like Chrysler Is Going To Go Bankrupt Again",
-     "category": "Stellantis",
-     "news_ids": [
-      "e38648903b"
      ]
     }
    ]
