@@ -2099,6 +2099,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "generated": "2026-12-20T07:12+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "馬斯克料未來買車非必需 稱改用Tesla Robotaxi更方便且成本更低",
+     "category": "智駕",
+     "news_ids": [
+      "ba0ada4888"
+     ]
+    },
+    {
+     "text": "全球汽車業2027展望：銷量估破9000萬輛 晶片荒恐推升單車成本近400美元",
+     "category": "座艙・SDV",
+     "news_ids": [
+      "00de9c1fe2"
+     ]
+    },
+    {
+     "text": "Could The Dodge Copperhead Debut The Gen4 HEMI® V8?",
+     "category": "Stellantis",
+     "news_ids": [
+      "7e10daa9ef"
+     ]
+    }
+   ]
   }
  ]
 }

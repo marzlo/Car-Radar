@@ -1,27 +1,27 @@
 {
- "date": "2026-12-19",
- "generated": "2026-12-19T10:36+08:00",
+ "date": "2026-12-20",
+ "generated": "2026-12-20T07:12+08:00",
  "ai": false,
  "items": [
   {
-   "text": "澎湖縣政府提供公寓大廈電動車充電設備設置指引 協助住戶安心充電更便利",
-   "category": "電池",
-   "news_ids": [
-    "4508616fb6"
-   ]
-  },
-  {
-   "text": "Ford, GM stocks rise, Stellantis shares slump for week ending Dec. 18",
-   "category": "Stellantis",
-   "news_ids": [
-    "025f278928"
-   ]
-  },
-  {
-   "text": "據悉Waymo遊説紐約重啟自動駕駛出租車落地計劃美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+   "text": "馬斯克料未來買車非必需 稱改用Tesla Robotaxi更方便且成本更低",
    "category": "智駕",
    "news_ids": [
-    "01d6f7374f"
+    "ba0ada4888"
+   ]
+  },
+  {
+   "text": "全球汽車業2027展望：銷量估破9000萬輛 晶片荒恐推升單車成本近400美元",
+   "category": "座艙・SDV",
+   "news_ids": [
+    "00de9c1fe2"
+   ]
+  },
+  {
+   "text": "Could The Dodge Copperhead Debut The Gen4 HEMI® V8?",
+   "category": "Stellantis",
+   "news_ids": [
+    "7e10daa9ef"
    ]
   }
  ]
