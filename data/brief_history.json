@@ -2127,6 +2127,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "generated": "2026-12-21T07:42+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "特斯拉德州累計投資破8000億元 新建晶片與機器人廠擴大垂直整合",
+     "category": "座艙・SDV",
+     "news_ids": [
+      "1da98132bb"
+     ]
+    },
+    {
+     "text": "Exclusive: Stellantis Pulls Out Of CES, Again",
+     "category": "Stellantis",
+     "news_ids": [
+      "48e70bc8c3"
+     ]
+    },
+    {
+     "text": "零頭款＋零關稅齊發！賓士 12 月限時優惠倒數，12/31 前領牌搶好康",
+     "category": "供應鏈",
+     "news_ids": [
+      "69abf18cca"
+     ]
+    }
+   ]
   }
  ]
 }
