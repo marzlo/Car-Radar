@@ -2155,6 +2155,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "generated": "2026-12-22T10:14+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "當科技執法會移動？德州小城考慮自動駕駛巡邏警車",
+     "category": "智駕",
+     "news_ids": [
+      "43554fbd44"
+     ]
+    },
+    {
+     "text": "Made in America: Toyota’s $100 million electric forklift factory",
+     "category": "車企動向",
+     "news_ids": [
+      "79992d2afd"
+     ]
+    },
+    {
+     "text": "Stellantis Sells 18.2% McEwen Copper Stake for $228 Million",
+     "category": "Stellantis",
+     "news_ids": [
+      "59fb9068ee"
+     ]
+    }
+   ]
   }
  ]
 }
