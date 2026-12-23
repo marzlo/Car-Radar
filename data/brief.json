@@ -1,27 +1,27 @@
 {
- "date": "2026-12-22",
- "generated": "2026-12-22T12:09+08:00",
+ "date": "2026-12-23",
+ "generated": "2026-12-23T08:34+08:00",
  "ai": false,
  "items": [
   {
-   "text": "個股：攻車電商機，金寶集團揮軍CES 2027，大秀智慧座艙/毫米波雷達整合服務",
-   "category": "座艙・SDV",
+   "text": "全球智駕商業化提速 20股機構一致預測2027年、2028年淨利增速均超20%",
+   "category": "智駕",
    "news_ids": [
-    "a0f550132b"
+    "087f91bf6c"
    ]
   },
   {
-   "text": "鴻海首度參展 CES AI 與電動車分在拉斯維加斯兩館",
-   "category": "供應鏈",
-   "news_ids": [
-    "67dde6eae6"
-   ]
-  },
-  {
-   "text": "AI 推升晶片成本 車廠巨頭 Stellantis 傳調漲美國車價至少 2%",
+   "text": "庫存堆滿還漲價 Stellantis傳1月美國全車系漲2%",
    "category": "Stellantis",
    "news_ids": [
-    "bbccb08b0d"
+    "6a1ee149ad"
+   ]
+  },
+  {
+   "text": "歐洲11月EV銷量暴增5成；陸廠猛、比亞迪翻倍 - 頭條新聞 - 新聞",
+   "category": "車企動向",
+   "news_ids": [
+    "094f8d8a28"
    ]
   }
  ]
