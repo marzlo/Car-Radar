@@ -1,27 +1,27 @@
 {
  "date": "2026-12-24",
- "generated": "2026-12-24T08:31+08:00",
+ "generated": "2026-12-24T11:40+08:00",
  "ai": false,
  "items": [
   {
-   "text": "鴻海深化電動車底盤布局，再注資德國 ZF 合資公司 5,500 萬歐元",
-   "category": "供應鏈",
+   "text": "Zeekr starts pre-sales of refreshed 001, with launch and deliveries set for January 8",
+   "category": "電池",
    "news_ids": [
-    "00d5e39895"
+    "cdf4d05c31"
    ]
   },
   {
-   "text": "特斯拉向首位外部客戶交付Cybercab，頂住美安全審查推進自動駕駛",
-   "category": "智駕",
-   "news_ids": [
-    "41d0310a96"
-   ]
-  },
-  {
-   "text": "You Can't Charge The Tesla Cybercab At Home. Here's The Workaround",
+   "text": "美國電動車補貼退場變局 特斯拉市占逆升、二手車銷量估增26%",
    "category": "車企動向",
    "news_ids": [
-    "8a18951aa2"
+    "fc6269bc82"
+   ]
+  },
+  {
+   "text": "產業：電動車紅利退燒、機器人商機接棒，東元、富田-創、和大搶攻關節供應鏈",
+   "category": "供應鏈",
+   "news_ids": [
+    "db38855502"
    ]
   }
  ]

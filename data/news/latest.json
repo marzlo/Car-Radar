@@ -1,8 +1,386 @@
 {
- "updated": "2026-12-24T08:31+08:00",
- "feeds_ok": 8,
+ "updated": "2026-12-24T11:40+08:00",
+ "feeds_ok": 9,
  "feeds_total": 10,
  "items": [
+  {
+   "id": "cdf4d05c31",
+   "title": "Zeekr starts pre-sales of refreshed 001, with launch and deliveries set for January 8",
+   "summary": "The 2027 Zeekr 001 comes standard with a 900-volt high-voltage architecture and a 95-kWh battery, capable of charging from 10% to 80% in as little as 5.5 minut…",
+   "link": "https://cnevpost.com/2026/12/24/zeekr-starts-pre-sales-2027-001/?ref=rss",
+   "source": "CnEVPost",
+   "lang": "en",
+   "time": "2026-12-24T11:37+08:00",
+   "categories": [
+    "電池",
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": [
+    "ssb"
+   ]
+  },
+  {
+   "id": "fc6269bc82",
+   "title": "美國電動車補貼退場變局 特斯拉市占逆升、二手車銷量估增26%",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNa01zeWVuZzM0S0p2bmVGTWhZTkM4ZDhtNERaelVpSWtlU1RLZXB4Y1ZTeHRxODFhVVhkMkdPN3BQUEZsUDhVaG1VcHFLOUVZdmxjQUhkVGhFYmVsSzhucURGQXFpZ2NpYTdWLXUyVlB4aGpyaV96ck9OTTVBX0FqRlRuU1ROZ1ZjQzFOMlpVYldEcFp3djlpZUxFQS1ScGVCdHBsSVlxejFRdWdmWllUbkloYXRIV2ZibDMyQUxxVGhzTjduRmFrcFE0eWd5elhJcE9kOHY5Q0R2SmxCRGVSV3Nhbl9mOTZmeXlfQnlvcG5ncV95VFZyYmdBSmN0RldEaXZ6RkNMRzhualFZUGNSRzd4b2tKNnpMaXFpb21JZXBjeDBSYzltd1lDVTdhX1FGSVJZZXkyOTZTT2hRbk5hQ3RJLW1uTGpuZUgtMUU0T3ZSZTJxanBhT2ZGRHRlc1ZYeHV3VWFwNzI4c0tsQUszSFUwOGdZX1h5RmpNaEJzS1VlVHFY?oc=5",
+   "source": "Yahoo新聞",
+   "lang": "zh",
+   "time": "2026-12-24T11:29+08:00",
+   "categories": [
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "be9ac45d65",
+   "title": "銷售戰報／2026年11月台灣250c.c.以下機車市場，銷量跌破5萬輛但一品牌有亮點",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pekNyNHJBY1hsdHpfUmtUSlA2bnVfRFBpSkh1Ul9xMmZ3NEdQY2VmYWJZdGwta190NjZnc1RDZkI5ZC02cVVsRHNJaG5PRzI1Umc?oc=5",
+   "source": "地球黃金線",
+   "lang": "zh",
+   "time": "2026-12-24T11:19+08:00",
+   "categories": [
+    "其他"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "db38855502",
+   "title": "產業：電動車紅利退燒、機器人商機接棒，東元、富田-創、和大搶攻關節供應鏈",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMTlaSGJ5a1o2U0kzaDJyYTlCQ2tvOUtQT09WRXdEY0xNYlJVNGFjR0lWLWpCSmdOYU9La3hyRWc0QlZDdHYxQm5yUTI0RnZDWUhVVzlnRTRIcFBtc3lKMUNzMHBHbHdLLTNBQWVTaHkzVERXbkcyVnJBaTZJcXdMdml4clNvUEZ0?oc=5",
+   "source": "富聯網",
+   "lang": "zh",
+   "time": "2026-12-24T11:18+08:00",
+   "categories": [
+    "供應鏈"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "9b436fd6e1",
+   "title": "Kia 全新入門 SUV 蓄勢待發！保發中心提前透露車型編成及可能售價",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13cGUyQVZiYkRVcElFb0VXVmFoLTRaa05vQWEyaGZKUVk4WHh5VzVLaDEtaThKa1ZrSmtCYV9DMXFhdTFGRVdfa1pn?oc=5",
+   "source": "自由電子報汽車頻道",
+   "lang": "zh",
+   "time": "2026-12-24T11:03+08:00",
+   "categories": [
+    "其他"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "4fb2b99f56",
+   "title": "日媒曝日產攜手豐田合作油電動力 日產股價應聲飆漲14%",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qSlllb0ttd3M5NS1rUXdLcnFQbF9OSHlWOWZWeVk5Z2c2TUticnhoYWJHZVpDYnhFZktEdTI4eGNqLW1aRFY0YWNibGtVUENqUmtSbEVKRXIzYjVzMjZBOGNuZ2hVdw?oc=5",
+   "source": "民視財經網",
+   "lang": "zh",
+   "time": "2026-12-24T11:01+08:00",
+   "categories": [
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "6efc32040d",
+   "title": "特斯拉首次向私人客戶交付無人駕駛汽車Cybercab！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUm5YaUFnUGNGNlJrMzVqeUpQaFhGb2JiejQ3SGdTaTh3NkZjMlV2UFRvczc4Z05aSlhIc3hkanluU0R0azVRVTNFUUhhandyUkNWNW1qYi1HRHZUWmZ6Y3BfMEp2Zm8tdm1iNF82Y0Exb1YwQWw1WG9JdzJ5bWNsbk55UGNJYk9qOTNfaXIyaVFwQ3BnMVo5am1KOXR2MFFF?oc=5",
+   "source": "群益期貨",
+   "lang": "zh",
+   "time": "2026-12-24T11:00+08:00",
+   "categories": [
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "c49aab5ad0",
+   "title": "港股異動| 希迪智駕(03881)盤中漲近5% CT17-1S無人鑿岩機器人完成首批交付井下鑿巖邁向無人化作者智通財經",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10Smh0S21DUENhazZPSEdLSFVLV0VraVVrYTBYdWtMaDBjZ3BMa1VzV25YU0d4aHIzSXRkdVNtVnMzMzVIR1RTb1E0TUtOZ1NCWkdNVU5rMWtZMlFRZDdyMlZ5UXVvUGZ5TnN0d2NtNWI?oc=5",
+   "source": "Investing.com 香港 - 股市報價& 財經新聞",
+   "lang": "zh",
+   "time": "2026-12-24T10:37+08:00",
+   "categories": [
+    "智駕"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "94450119a2",
+   "title": "Chery's iCar refutes viral photos of torn EV, releases icy-road crash data and scene images",
+   "summary": "iCar said that the accident was caused by the vehicle skidding on an icy road and colliding with a stone pillar. Read the full article on CnEVPost .",
+   "link": "https://cnevpost.com/2026/12/24/chery-icar-refutes-viral-photos-torn-ev/?ref=rss",
+   "source": "CnEVPost",
+   "lang": "en",
+   "time": "2026-12-24T10:31+08:00",
+   "categories": [
+    "其他"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "7e4954ba21",
+   "title": "日產半年燒掉 4,930 億！被現金流逼回談判桌，傳重啟本田合併、再找豐田供油電，ADR 飆漲 14.8%｜股市話題",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiygRBVV95cUxPTHBOMEc3aUpROEZGcWVNc2pycm1HMFh2XzA0TC1YMFVyNDkzSkF5R3lXLUpXcXZvVDR3SFdqVEVWWDJuNXZhaFRmdi1La1drTGU3X1VRcm5MdDNEcDNDWkNJWnl2Ny0xMW9SX09feEZKeGlQaWVBdWR1TTl4dEQwV0x0eHVUSkRrYkVWaDJyMjZyMVNPQVk5VktLTXhhMkhFamJCMzVucFY5UEVGVEl1MUFXQ2hPOW41RU1HY2VvQTVYWVlNb0JvVFpfMmwwQ0NHWUlDbjJpcWNmV1Q5SldJU1lVSVlRZmx2ODV2V1BYWlQ5dXBjTmF3ZGlzbFpzYXJ4UXV0ckhNZ212LXk2NUZwcmtSMVNETEJvbThGblh2UjhjYk5FLUZURHB0YUltdGJ4VnpURlg4bk10Qk9SbklIUnppWXJjREJHY0pRQ18xRldadHVzS3dGM2gxTmcxN0I1VjlVaWFzaFJ6TUxUZk5PQlBRWWtwdFQ5Q3NOUVRLUzZwckUtREhOVG1vQ1F5MnpHZE1sQ3JhTml6c01OQmxDSXNpZXVybTNoYUxvN3VvVDhPeE1sX1JuVnVVZHhsOEk4ZVZLeVV3TTZSMTNaV0xzckFWYVF6R1B6RGw5UjBJREo0TUFrNzh2QktlQm4xOUtyV2ZfSG9CbTBOVkVIdm81ckZnMDZWcmZzck1QX3o2UGVHUFB4LUpkcU9kREY2b3hYcVV1WHJDbXhMY2lwbzQ4eFBsbGxCVUlTb0tQaS1ZZkVMQWJhN0RQcWJ3?oc=5",
+   "source": "永豐金證券",
+   "lang": "zh",
+   "time": "2026-12-24T10:29+08:00",
+   "categories": [
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "fd3b1b9600",
+   "title": "發現金還不夠！新光三越再加碼豪發1.5億點數抽200萬賓士電動車- 生活",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPdXpuZkVQZ2VMVkdfeDNfaEFMbVBrX1VhSFk0akdDTTZJVExPZ0pDZWM2cHlib0JHckhzS014R29lRVgtRml5eHg5TG5zakFSd0Q2Y3lKQWhkeWJSei1v?oc=5",
+   "source": "工商時報",
+   "lang": "zh",
+   "time": "2026-12-24T10:21+08:00",
+   "categories": [
+    "其他"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "b39164c0d5",
+   "title": "希迪智駕交付首批無人鑿巖機器人",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85OUdEaTBDMU9oVmFBOHNnYkJXX3NDMFFRRFlyUHJNLU9CbnRISWYxWklvUHJjQ1lpMS1IamdPcjlOaGt5OUlmQl9jUzdQamI1RXdKMHNyNXNuWmNyQnAxSXZUU2dQSzVqclE?oc=5",
+   "source": "TradingView",
+   "lang": "zh",
+   "time": "2026-12-24T10:20+08:00",
+   "categories": [
+    "智駕"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "475213b0d5",
+   "title": "福特六和從高中技藝競賽到國際國手培訓打造汽車技術人才培育鏈深化產官學合作與專業技術傳承以實際行動落實企業社會責任",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi-AVBVV95cUxOMTB1YktUZ0NTSlpkY3B4enlCZXlZTGJybUtHYWhSNXZGT0s1OUFKdktCQlBqczgyaHdMbUxTSHBxalNrcHZqMHdaTzUtcHBKR0pub1U5Zk5hV2hqNk9yb2F5N3NlMGgzNWVXWnJPc2lueGtsYzAtMGZWS1pDejRoUGRMYXpJbkFQSTJHNFN5eHdqM3NzWHNSY0tGcUM3QXRaTXZkSUYwUDJQcXRaUTJTN2RGV2JzZFBPaTZCUGhpS3BhdGQ0ZXJnUVdHbk9RcDNlNzdZU1RiNjQ5OWgwZW56WTJPSHJzU1ktel9pV1U3SGFPcnBFem5ya0NCNzhhdzFMMW1zVmRtZ2xVT2JVem94bTcwcGdzOVZ5NlplbVJjZUtpYVljNkJoSVQ2eTRMdFlUOTNKQmNWWDZEcUluMnVLMzJ1MjQ4VXloblhQcktLRGE3dFdEN3FWSEpoWTJDUENrR25vYzNqN2N0NmpQd21Cbm1CeUNBandIWkdVV1U4bW5idWJjT3pKOV8ybWtTOGYzaVhoZm9YYjUwdURKa1ZxVGc4THNiT29yZXZlMmxTVW40T0V1c0JsZVNobml2ZV8tcjB1NGVhZXVjVFp1ZlJ1LVBiTkQ4dS1UQjVnM3I2clZqWXltc3lpaDNDQlV1Nnc2SlN5ZDQyV0w4LWc2REFIdzZXTUsxRF9rMDMzYlNPN2llUmhMOXJaN0RYUElMQ0FzM1g2OVB1Nk9RMWJ0T0JWbElfMDlFMW90blo0MTNIaHdoTWFHd0hkdWoyMGRLRDQwX1NheklvcUl2S3JEUXg1YlZTeEJrMkV0UlhzdS1fTlcyZGJLem5iWHNyYUQzY3BtSndQd3M4UFY5eVI3alp0RENxdXotZldlTXdlNmdvWTdETHBjQ29NWk9xMlgyd181ODFwM0x4WUJDRlJYVGNpYW1BdWRwVUNPWWpxSDdCWjN4cjAtQXh3ZldSS3gwa1I2TjhIV1gxTzZQQ0dXMklfYllMaEg0cXVq?oc=5",
+   "source": "Yahoo - 汽機車",
+   "lang": "zh",
+   "time": "2026-12-24T10:15+08:00",
+   "categories": [
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "1b80b2138b",
+   "title": "電動車族福音！台東知本森林遊樂區快充站明啟用 逛森林也能快速補電",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xb1d2U3QwU2xJbHJuVGZ4c0xEQTlza19yaDBhMy10V0JIZkkwRVlISXVyYzZWbUhDTzRrZWZwT2Y2LUt3NERNYUt0OEExcWRoV2lIdlZn0gFWQVVfeXFMTXFvV3ZTdDBTbElscm5UZnhzTERBOXNrX3JoMGEzLXRXQkhmSTBFWUhJdXJjNlZtSENPNGtlZnBPZjYtS3c0RE1hS3Q4QTFxZGhXaUh2Vmc?oc=5",
+   "source": "UDN",
+   "lang": "zh",
+   "time": "2026-12-24T10:08+08:00",
+   "categories": [
+    "電池"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "ba226881f0",
+   "title": "U-POWER 從第一站走向新里程 攜手車主滿電迎接2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yNnRxSm9VT1dCUjlPUGtLQmwtaWxFNVZCYmZCWnUyWjQxSHhzLXJkTTYyeXhNeUpxaXV5eEcxOWdrVjhDUG5YYWRQLXNqWFRLRDVXZHZ3UXVJQXlGaWtr?oc=5",
+   "source": "中時新聞網",
+   "lang": "zh",
+   "time": "2026-12-24T10:08+08:00",
+   "categories": [
+    "其他"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "4866f0639e",
+   "title": "日產繼本田之後 傳與豐田商談HEV領域合作",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YcDVmY3haVUZtTXdBLUhqZjZYNXdhbWtfRG1OZWx4UmI4ZWFVREtJU2FTdjcwNWdiMlpLc0lydmZjZG9FVExqcWw3LXJfTERGck5LSXpxWGNTbkFvQ0xvN0gzNkItcS1BNzJN?oc=5",
+   "source": "DIGITIMES",
+   "lang": "zh",
+   "time": "2026-12-24T10:00+08:00",
+   "categories": [
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "18bc6444b4",
+   "title": "傳豐田接洽日產洽談引擎合作，擬供應油電技術共抗中國車企",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYjBCRVhLeFZPUnplNmtMcmVuX2lSWHhRYkV4SXl2NUNEWnZDUmNYMzhRMTlfdGZUR3RSVzNwd0xRMVpqREljTGM1QVpTZ3Y5bDdxMEJBS2hqVFE4YXQzR0o3SmtLV0JrcEFjRzlxdTlIS3BsT09yTmNYX3U4amxvZ1VoM21wNHc3OFpjZ3VJOVFIMFZfdWc?oc=5",
+   "source": "TechNews 科技新報",
+   "lang": "zh",
+   "time": "2026-12-24T09:52+08:00",
+   "categories": [
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "16b5e264d6",
+   "title": "月付299英鎊訂單翻三倍！Mazda6e登英國Leasing.com最受歡迎電動車第一",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQa3FJZ2RNbWJJQy1PQ2lXeW83RkVod09lZTVuN3RoenlaNnRaVUJFNmJ2aDBkd25sdkNlZWlvTkxCcnJRS3EwcWRGN0lOWmJaNGx1MFNJRE9wcTVLcEQxY19jSjR0ekgyLWdQUHBMUkRVZUNaa0N3dy13ek1YODVid1dMYm1aU19pQmttRmYxRGpXQnlldXpRaVpoVkVxM2VDQXRpNG14NXIzY3lmbVFHN0U1am13TkZBZjVkTjRCMFFVeXBZdi1BZmIyTjB5ZVByclBiWENybHcyQmI2ZzNMZVExSkVCYV82MHlTZU9zbHNtM19DZ1dyYkVEdklJMU96Vnc1ZWgxU2k0X25KXzhfVHdPc0psVTlDeXM2UGVaUEFTSTZ3NDVSUFY3RFY2c2YxM01rb1ZZOFRPSnJYbVZWaVZyWmdBT2ljZHJDR1Q4TGxKRlVVaG1oS3NPaDVNNk1hVWc?oc=5",
+   "source": "Yahoo - 汽機車",
+   "lang": "zh",
+   "time": "2026-12-24T09:44+08:00",
+   "categories": [
+    "其他"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "54ecd2e593",
+   "title": "傳找本田重談合併又尋豐田採購引擎 日產汽車股價大漲",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGNTBEOEpmM3QtMGdrNW1KdlR0Yk5sX1hJNzJuWE83U210cDg3bVIzZXVhS1RiZDA2T2ZsUjB0SV9CUVdmME9YeDRNZ3lKY3dVSHVpM09lYjBUbFhCSnNScHZnbERRellOS2tyUkVYRQ?oc=5",
+   "source": "知新聞",
+   "lang": "zh",
+   "time": "2026-12-24T09:22+08:00",
+   "categories": [
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "34495f13ea",
+   "title": "Tesla(TSLA.US)首次向外部客戶交付Cybercab財經新聞Financial News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZDVKVF9sUGQyTTB5V2JsR3dueWNxWGp3clNKT2ZuUkdPTjQ3THdzelhjSjR5cVM5ekZGN3ZyMWJCLXd6U3pRUS1qQW02T1NNSWtuUE5sdV9ZZXNTc3RTbnZlSXRqQVdObFZaMFVSWDZMN21mbXJ2TzlaQVFjRGxuMzNhSVZTQQ?oc=5",
+   "source": "AASTOCKS.com",
+   "lang": "zh",
+   "time": "2026-12-24T09:12+08:00",
+   "categories": [
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "ef09133114",
+   "title": "Nissan｜日產汽車股價一度飈升14% 據報已重啟與本田汽車合併談判",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxPVGNCXzJHQjJjamM0b3pqaVo4dE9XWG9RSXNzWG5fLWdqNXJrNkliMDBfQmdaZUJWTXVaeFVpSmtvS1dXNXlGN2JCbDhYREdfTC1CLVp2T2JuMzhSenEzbms4bG9QaDU1SnNObVNpWkFqandmamVWdm9reEhsRmVlN3RNN2JGUlBRVE9jMlRoTEJRV1pQNHZWR0xDd2hGYlQxcWlfa2xFZDJjSjVPdTV6OXI2VFhBd01yZ0wtM1VweUI1Y3o3X0FfTzkxbFJncFY5a1Zad250OWpZWGUxa0QxOHB5QWU1NkI2cWJoOTdFZkk3ckc3WDRpX1ZiTENzQ3BYY0VOa01abmYwTXBIaFR2WHFFN2F3VkNwdWtIZFZ1SlJyakRLakFoLWJXbFBnNU1MTm9vRnNIN05ocXdiMmE0QmlnbDZ2TEpkRHBtVUVtSjM2QjZwNFRLMjU3cnVReGJnb1JjQzBGd3lzQy13M3cxWVBSdDlpMExaX0xWbS1YQ0U2dlZBTFp1RnFTUDlROUwxRkZTYlFiUmRkeldVV3V4NVBR?oc=5",
+   "source": "香港經濟日報HKET",
+   "lang": "zh",
+   "time": "2026-12-24T09:04+08:00",
+   "categories": [
+    "其他"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "75ced9dba4",
+   "title": "Subaru首款Wilderness電動休旅預告 疑Uncharted越野版1/5揭曉",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbnk5eWExYzN2RDNYbFhlc0gxQkxQeEt5RkVRdzZpY2NpaVd6TjZQNGFycmlJaWQwdEdvWTRYUW9oV0xhQXNVa0tlWUxkNTBOYWRFS1VUdnItbFo5bFRuTnB0UkxzZTlJbkE3S0N5SnhPd3VPVVlwZ2hsUlFaQ2E5b2IwbkZCT19ZZGRiRE9TZ1Y?oc=5",
+   "source": "CARLINK鏈車網",
+   "lang": "zh",
+   "time": "2026-12-24T09:02+08:00",
+   "categories": [
+    "其他"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "272b1ff7ab",
+   "title": "日本車廠｜本田證實與通用分手，日產傳找豐田求援",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YeERUak5KRDlXMDNMTUJQQzZUWDJMajBYWnU0YmRUdkh6VlZuMVZFS2FjSzBBME5aZUNOZW5XV0ZXeEJCNmtFWTBjeS1MZGpEczhwaTRn?oc=5",
+   "source": "優分析 UAnalyze",
+   "lang": "zh",
+   "time": "2026-12-24T08:58+08:00",
+   "categories": [
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "1fc3861bcf",
+   "title": "日產傳與豐田洽談油電技術合作 股價一度飆漲近15%",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91UGlvY0NyYlBwcUpJUnRxT0NzZFcxZW9aaVJsQ3dHeTd0UFJKUlQwQUpZMm1TVDh3V25BV2RIYml0Ti0yRHhGSkk3V0xnaUQyT044eGtB?oc=5",
+   "source": "優分析 UAnalyze",
+   "lang": "zh",
+   "time": "2026-12-24T08:52+08:00",
+   "categories": [
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "9752b146c7",
+   "title": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
+   "summary": "Somewhere, a guy in Pit Vipers is recording a Facebook video from the front seat of his pickup claiming that Chinese EVs are inherently unsafe. Unfortunately f…",
+   "link": "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap/",
+   "source": "Electrek",
+   "lang": "en",
+   "time": "2026-12-24T08:48+08:00",
+   "categories": [
+    "其他"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
   {
    "id": "f45741a0a9",
    "title": "貝佐斯投資Slate電動皮卡投產 含運費約台幣83萬手搖車窗",
@@ -58,6 +436,21 @@
    "time": "2026-12-24T07:44+08:00",
    "categories": [
     "供應鏈"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "6ca443e1a0",
+   "title": "半年燒掉近5,000億日圓 日產傳再找本田談合併 ADR飆漲近15% | 國際焦點 | 國際",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FcjVnYTctWjhzWEFseGNEdkZXSmpndDc3ZHdUN0ZnX3g3dWEyOWZHdm5meGNqNktkZUozaXlFQjhnM0pWdS1WSjR1bkltM2pTYkRwRkI4RGJwZw?oc=5",
+   "source": "經濟日報",
+   "lang": "zh",
+   "time": "2026-12-24T07:43+08:00",
+   "categories": [
+    "其他"
    ],
    "via_search": false,
    "forced_issues": [],
@@ -152,6 +545,21 @@
    "time": "2026-12-24T07:02+08:00",
    "categories": [
     "智駕",
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "527830bc16",
+   "title": "特斯拉已向客戶交付首輛Cybercab",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZXlzSjFKaEwzNVpuamVyUEV5SUVHWHZjQklqZmVuSGY2ZmlhZUQwaTVOek9uR0RNeEVrM2Rfblh2cjEzM2hvNXdPZ1J3V0hob052WWwxTU5HVGtiRTQ0d1Bac3ExNnBMTVAzXzhvclF4MmtDemF2d195VFA2U3JuVlA1QzF1ZkRuUUJoUGlOS3JwXy04bTdQTjlVZkdHV2Rzblh3bTVWNlpiTTdoaEpzSUpRLWF2MkFLUU54aTRxckpmNE80eWlKQnRIUEU5bks1MDNPRll3?oc=5",
+   "source": "TVB",
+   "lang": "zh",
+   "time": "2026-12-24T06:58+08:00",
+   "categories": [
     "車企動向"
    ],
    "via_search": false,
@@ -310,6 +718,22 @@
    "time": "2026-12-24T05:30+08:00",
    "categories": [
     "電池"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "d91396aa34",
+   "title": "Stellantis shares climb as investors weigh balance-sheet reassurance and turnaround hopes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaEZCUVpWR2NIN0haWm5hUTJESHdRZmIwdi1lY0J3b2lrXzd5RUlTa3k3dXBLNzlBajZmbFdTYmpyVjFaV2ZJSENYeFRSUk1fNmZIMDdEZ0J6UWhCc0gyUXlmTkc5SFhCMlJja3k1NTlKWDBYY0lxdzZnNTl5ZnJ1SzBnSjNHWG5YQVdWLUJyOXpfdFVwa3NabnR1dGVGQkJWdVpLLWIyT010QzR0VzVqNmRuMmRNZ0xDdE1ZUUhwbw?oc=5",
+   "source": "Quiver Quantitative",
+   "lang": "en",
+   "time": "2026-12-24T05:18+08:00",
+   "categories": [
+    "Stellantis",
+    "車企動向"
    ],
    "via_search": false,
    "forced_issues": [],
@@ -564,6 +988,24 @@
    "issues": []
   },
   {
+   "id": "da8c306c11",
+   "title": "陳美寶訪廣州與官員會面 考察自動駕駛企業",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zT0hjcTZjcGdPTGIzMm9tVTVGODhwNFo3RDRidHkzaXlHTzRyb1NjOW1YZDNvRmtxTF93cnR2X2UxVnQyWVNzdHprY0lXYUQyUjJFdEJiRkY4NGdNWjlDVjhFOA?oc=5",
+   "source": "熱血時報",
+   "lang": "zh",
+   "time": "2026-12-24T01:09+08:00",
+   "categories": [
+    "智駕"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": [
+    "adas",
+    "issue-20261006-ybh7"
+   ]
+  },
+  {
    "id": "8c5137bf41",
    "title": "觀看 Tesla Cybercab 自動交付給首位車主",
    "summary": "",
@@ -605,6 +1047,22 @@
    "categories": [
     "車企動向",
     "供應鏈"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "0b18055d01",
+   "title": "I Drove Jeep’s First Proper Hybrid. It Feels More Like A Toyota, And That's Not A Coincidence",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRnFJV1VYOWhNRTdvVGVvaVl6UnNkRmZGbnotZWlZTlBBNU5LTHg5c1p2amVBcTRyQTF1cmxaVHBiREVsMFZ0RHczb3ZyNTlqT1Q0ZUwtWjhIT09DbTJsNzFJSmh1ZXNVYlRNeDA3SnhCeFhJcDJkOXFROWFKbGt6WlpQN3hnMzlh?oc=5",
+   "source": "InsideEVs",
+   "lang": "en",
+   "time": "2026-12-24T00:43+08:00",
+   "categories": [
+    "Stellantis",
+    "車企動向"
    ],
    "via_search": false,
    "forced_issues": [],
@@ -725,6 +1183,38 @@
    ]
   },
   {
+   "id": "b3c338ecbd",
+   "title": "【即時新聞】記憶體晶片成本激增，Stellantis(STLA)傳2027年起美國車價調漲至少2%！-川爺講美股",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNDJFSEU3U0pXRFRZOGw2b1RnUGthcS1qQVFuZENEUGJoNWMyY2F0RUlXN2ZVelBld1hFSmZFSlZ1eUw5dk9CdXFCajNVMHVzRDY2cmpkdk4ya0JCRFJkSjNGMnJKcXNrWmxSbXlod0VYMUhhbGxOUmRHSDAyd0FXTE1YUQ?oc=5",
+   "source": "CMoney投資網誌",
+   "lang": "zh",
+   "time": "2026-12-24T00:06+08:00",
+   "categories": [
+    "Stellantis",
+    "座艙・SDV",
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "790b3b79c2",
+   "title": "AUTO ONLINE 汽車線上",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02UzFxa0dxX0xwaGpRY3gwQmx6SmwxQ0lBNV82WW5YeDZLSkVoMnVJQ2RCMzB1YjlOWDl1c2tjQ1YyRnJMUUpZVVhXMVN0c3JlOUlR?oc=5",
+   "source": "AUTO ONLINE 汽車線上",
+   "lang": "zh",
+   "time": "2026-12-24T00:03+08:00",
+   "categories": [
+    "其他"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
    "id": "8afdd81417",
    "title": "Stellantis Faces Doubts Over Its Turnaround",
    "summary": "",
@@ -789,6 +1279,21 @@
    "issues": []
   },
   {
+   "id": "4ecb22498c",
+   "title": "執行董事藍水生增持易控智駕(07687)1.2萬股 每股作價約55.41港元",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlI5VnJvR1ZWSEZQX25jMXI0dkZ3Ti1KVVBhTW9DOGhlZWtYTXVRMWJEcFo2SUQ3djZTUXZfTnMtS1NWMkFobmoxcG9GREN1ZWVOc1AyZTVES2xmaXVzNmw1V2NkZG5CbzdqdjV0bUlnQUhTZktBb09kbTh1cHB3emJWRmNNX1dXak16SVB5U3psbTRjcjRTcm1kcXE2SWtPZnNtdVdnc2FBQ0RfblFQcXpR?oc=5",
+   "source": "富途牛牛",
+   "lang": "zh",
+   "time": "2026-12-23T23:09+08:00",
+   "categories": [
+    "智駕"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
    "id": "ae96e8fb76",
    "title": "Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly",
    "summary": "A Tesla Robotaxi was filmed driving at night with no rear left tire, grinding along on the bare wheel and throwing sparks down the street. The 17-second clip w…",
@@ -835,6 +1340,21 @@
    "issues": []
   },
   {
+   "id": "da89d5c313",
+   "title": "希迪智駕(3881.HK)：無人礦卡龍頭迎盈利拐點 具身智能打開長期空間",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR2lMUzJWdTl2VXhNSXZ0NnBiRHZ0cms1NXMwSGN0MEV1M3prOFdMbDN2TDZSWjBKZEJmM1JENHRfOGlMNnZnVWRhVDZzQUJXeUZ3WFFyVDN2QnZieEFYN0p0Yi14bHRDUTJab2p1TWZheEh1aUhDcTM0VXUtQkNuWGFaTFZkQjktNlRaUURZUW1Za3dHNTVMMjlrZUJoQUpLaWMzcUZmRHpCNU5OR1FZ?oc=5",
+   "source": "富途牛牛",
+   "lang": "zh",
+   "time": "2026-12-23T22:47+08:00",
+   "categories": [
+    "智駕"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
    "id": "13cebf3da2",
    "title": "Toyota 全固態電池 與新1.5升油電引擎進度",
    "summary": "",
@@ -853,6 +1373,22 @@
    "issues": [
     "ssb"
    ]
+  },
+  {
+   "id": "cb8725d008",
+   "title": "Jeep Wrangler Moab 392 日本上市，V8 售價 1,850 萬日圓",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oRzZxLUlJYkh4SzZfRWxqWnZWeXRuU1F0Q1F4VmNzbXVUWWdtRnRqOFlJN2tqaktjTnRqc0hMeFJXX01yTFRabHhLTno5bW95bkx1ekJkODMycG9VRUpjM0lmNDMxclU?oc=5",
+   "source": "車潮誌",
+   "lang": "zh",
+   "time": "2026-12-23T22:37+08:00",
+   "categories": [
+    "Stellantis",
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
   },
   {
    "id": "ecf6542024",
@@ -1014,6 +1550,7 @@
     "智駕"
    ],
    "forced_issues": [
+    "adas",
     "issue-20261006-ybh7"
    ],
    "issues": [
@@ -1076,6 +1613,39 @@
    "lang": "zh",
    "time": "2026-12-23T20:21+08:00",
    "categories": [
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "726876c33c",
+   "title": "歐洲車市低迷 Stellantis將暫停法國工廠生產",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPcXlXdjhNamhoNW5Pd0RYV0dHd1dVOGJQWUFNYVRQQ19PMnY3aFlTMnRVRjU2THZjSEYtcWlrYlNPUTE3RFJtVkNDendCZmVkOW1FX0lPOVJVYlVHdUNxeWR1WkpjdEJIWHdJX1RPY0NqS1ZQQjJrWHJ1U1ctdDJYNzZkMVp0enR6ZFZzNy1iMVR0Vldid1YwXzFRblVaVWhKM2tYWnoxN09oMDBxWS1ULUU3S2c4a0xoVUMyQUhtNnZzeHZIREEtZTFQaEdOUEtQYzdyZlRfWmJMcFFtNmpXSWJwRjdnVDJUc29XZjdsbUJYZ2JQclpaLXYwdjNLaFZQak54Y2RxWEdJejRRZkJsYlZBTW9yQQ?oc=5",
+   "source": "RFI",
+   "lang": "zh",
+   "time": "2026-12-23T20:17+08:00",
+   "categories": [
+    "Stellantis",
+    "車企動向",
+    "供應鏈"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "a8c581a1af",
+   "title": "【即時新聞】Stellantis(STLA)出售阿根廷銅礦套現2.28億美元，推動600億歐元核心轉型計畫！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRDlCcllHZERYclJKS2FNRnlrZThKeExrWGQ4M2lqYUVBUTAwRnoxb19uaWZFejJZQ1JqeWg3TGRjdjlIR1JSQk9TbVZVRFFhUmtjQldEWUc5MjN2VFRqUjkyZnNyaXJkbXczSVgwZnUweFh2SXpycFhlcXo5N2VEdnJJX25iNHdqcFVvdHgzVE0?oc=5",
+   "source": "CMoney投資網誌",
+   "lang": "zh",
+   "time": "2026-12-23T19:59+08:00",
+   "categories": [
+    "Stellantis",
     "車企動向"
    ],
    "via_search": false,
@@ -1395,6 +1965,22 @@
    "issues": []
   },
   {
+   "id": "ddf5170dc8",
+   "title": "美股異動丨Stellantis盤前漲超2% 出售阿根廷銅礦股權剝離非核心資產",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYV83dXZYSlFMb2RmZGhCam9XcEt6bndmZEpZRGNQaG1GVFMzaXAta1BVQ2xJOEEyelJDZnRXZkhDdlRMZHBVaU1id3EzeVpHME1qbzVsdGJzTkRfSUxJWlhTOS00VmtxWm9FM0pXbXBsbi10eVN4bHllUnk3OXNXaHVkeXBQLWxZdXc?oc=5",
+   "source": "AASTOCKS.com",
+   "lang": "zh",
+   "time": "2026-12-23T17:21+08:00",
+   "categories": [
+    "Stellantis",
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
    "id": "e5ed935e69",
    "title": "EU and UK avert EV tariffs with new rules of origin deal",
    "summary": "",
@@ -1442,12 +2028,29 @@
     "智駕"
    ],
    "forced_issues": [
+    "adas",
     "issue-20261006-ybh7"
    ],
    "issues": [
     "adas",
     "issue-20261006-ybh7"
    ]
+  },
+  {
+   "id": "08ddb951ec",
+   "title": "Stellantis NV股價今日上漲，五連陽延續反彈勢頭 作者 Investing.com",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56dWs0aXQtVk1OR2tDN1lDakVzMldkYXA2V1pRRkY2Y1RHaEJfRm5ReGtKVVU4d04yNGVpUE5mODRxRGJ6N3I3c0YydmNWbHFaVzNuSUJCYzl0Yjl6RGhlNEF3dWZTSTJKaUFvY2NXM2xEWGlOWWxF?oc=5",
+   "source": "Investing.com 香港 - 股市報價& 財經新聞",
+   "lang": "zh",
+   "time": "2026-12-23T16:57+08:00",
+   "categories": [
+    "Stellantis",
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
   },
   {
    "id": "37af83f346",
@@ -1560,9 +2163,11 @@
     "座艙・SDV"
    ],
    "forced_issues": [
+    "adas",
     "issue-20261006-ybh7"
    ],
    "issues": [
+    "adas",
     "issue-20261006-ybh7"
    ]
   },
@@ -1632,6 +2237,22 @@
    "issues": []
   },
   {
+   "id": "d7759c9862",
+   "title": "Stellantis N.V.: 12-Monats-Kursziel auf $4,23 gesenkt, Aufwärtspotenzial von 39%",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4TlduSU9NSGpSTDNvMDZCRFQ5ZlAtaWZCalNmdF9jR3haZVVTeHI1WFZvNzVjbWthRDZuQTBaMmphUHhmMGd2R0h6OXZzd0ItWnVja3NhcUQycXVRM1Z2N0dwSmplSUlRVG94UA?oc=5",
+   "source": "TradingView",
+   "lang": "zh",
+   "time": "2026-12-23T16:17+08:00",
+   "categories": [
+    "Stellantis",
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
    "id": "aa5bc9fb58",
    "title": "Detroit SUV gamble facing new sales test",
    "summary": "",
@@ -1688,6 +2309,22 @@
    "time": "2026-12-23T15:58+08:00",
    "categories": [
     "其他"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "4f3270e417",
+   "title": "Stellantis 售銅礦股權予力拓充實現金救本業- 股市爆料同學會",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53aGdZSFVrM2F1YUprVzJfbHNvV0RJckp2MU1mNkIzbW1VWDVPajdjRnNJeEl1YU5jbzBJbnNYTHZ2SEZHanhsdXRoVUN5Z0FhLWVYb2hUZlQ?oc=5",
+   "source": "CMoney",
+   "lang": "zh",
+   "time": "2026-12-23T15:40+08:00",
+   "categories": [
+    "Stellantis",
+    "車企動向"
    ],
    "via_search": false,
    "forced_issues": [],
@@ -1773,11 +2410,11 @@
    "issues": []
   },
   {
-   "id": "0113f6760d",
-   "title": "油價危機全球搶電動車 美國銷量為何逆勢跌24%",
+   "id": "242e0a06cf",
+   "title": "歐盟汽車排放法規協商破局、鬆綁卡關，「歐洲製造」目標缺乏共識",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxSTlpeHJCZkJpd29SSWlZbzN0ZXVjaEs3enF4dHFfMFJZcG9Jc0xYdXNSclhxQUprNzJ2UVhIUW1vVHRUY1o3Qjd6c1NGRkpUQ3Z0bzBkMm5CNERHb1gwcFJvWUtVZE9NV2c?oc=5",
-   "source": "CARLINK鏈車網",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lWGtMRGpPWXJrbVBQal9DYU9INktHYzVPZld3N3ZxNGZvX1hUZWlvWHRQdW8yQVo0M0JyMnAxS1o2WXZ1ZUpfMjNZdTV0VW1wUkE?oc=5",
+   "source": "地球黃金線",
    "lang": "zh",
    "time": "2026-12-23T15:16+08:00",
    "categories": [
@@ -1788,11 +2425,11 @@
    "issues": []
   },
   {
-   "id": "242e0a06cf",
-   "title": "歐盟汽車排放法規協商破局、鬆綁卡關，「歐洲製造」目標缺乏共識",
+   "id": "0113f6760d",
+   "title": "油價危機全球搶電動車 美國銷量為何逆勢跌24%",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lWGtMRGpPWXJrbVBQal9DYU9INktHYzVPZld3N3ZxNGZvX1hUZWlvWHRQdW8yQVo0M0JyMnAxS1o2WXZ1ZUpfMjNZdTV0VW1wUkE?oc=5",
-   "source": "地球黃金線",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxSTlpeHJCZkJpd29SSWlZbzN0ZXVjaEs3enF4dHFfMFJZcG9Jc0xYdXNSclhxQUprNzJ2UVhIUW1vVHRUY1o3Qjd6c1NGRkpUQ3Z0bzBkMm5CNERHb1gwcFJvWUtVZE9NV2c?oc=5",
+   "source": "CARLINK鏈車網",
    "lang": "zh",
    "time": "2026-12-23T15:16+08:00",
    "categories": [
@@ -1885,6 +2522,38 @@
    "issues": [
     "ssb"
    ]
+  },
+  {
+   "id": "b5a757b61e",
+   "title": "Stellantis售銅礦股權予力拓 充實現金救本業 - 頭條新聞 - 新聞",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOckxCUzE2YmNPU2hPd1pfMTAxLXk4dVNSaENIcmxoMUdBTmNHLUtESUp4TUdzODdDbFlSU3JNU1J2dGpubjhDMGEtRXQwZ1VxU2RUTmpEelY1UWhxc05NMTNTUWJFWjFRTXB1b3VEOU1lY3RaMEQtWWZVeWktYm41cFFtRWh5dWhOaXFvRGQtYWdkZw?oc=5",
+   "source": "MoneyDJ理財網",
+   "lang": "zh",
+   "time": "2026-12-23T13:32+08:00",
+   "categories": [
+    "Stellantis",
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
+  },
+  {
+   "id": "71e5bacdf4",
+   "title": "Stellantis 法國雷恩廠2月全面停產，加速削減過剩庫存",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QMXVGZndYWmh4SEZIZURvZWlKbEdEdWRYNzEydEJhaFJPR2ZmYjlPRzlrdHBIblFvOWZXdk5zcjhqRWdZRjJ5U2k3dEc0RkxjdUl5eF90UTdwc0wyVkplSkUyRE1MZHN1UUdyS3RPRzZxaDVaWDhlRGhn?oc=5",
+   "source": "BigGo 財經",
+   "lang": "zh",
+   "time": "2026-12-23T13:25+08:00",
+   "categories": [
+    "Stellantis",
+    "車企動向"
+   ],
+   "via_search": false,
+   "forced_issues": [],
+   "issues": []
   },
   {
    "id": "78ce4909d4",
@@ -2291,9 +2960,11 @@
     "座艙・SDV"
    ],
    "forced_issues": [
+    "adas",
     "issue-20261006-ybh7"
    ],
    "issues": [
+    "adas",
     "issue-20261006-ybh7"
    ]
   },
@@ -2524,8 +3195,9 @@
     "智駕",
     "車企動向"
    ],
-   "via_search": false,
+   "via_search": true,
    "forced_issues": [
+    "adas",
     "issue-20261006-ybh7"
    ],
    "issues": [
@@ -4429,6 +5101,7 @@
     "智駕"
    ],
    "forced_issues": [
+    "adas",
     "issue-20261006-ybh7"
    ],
    "issues": [
@@ -5270,6 +5943,7 @@
    ],
    "via_search": true,
    "forced_issues": [
+    "adas",
     "issue-20261006-ybh7"
    ],
    "issues": [
@@ -5674,681 +6348,6 @@
    "time": "2026-12-22T07:02+08:00",
    "categories": [
     "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "a868997c04",
-   "title": "Stellantis Shares Rise 7.67% as Automaker Exits CES 2027 and Weighs U.S. Price Increase",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeDVtekZjMmRrOFJZRXhxdkMxckNzRmkwLWdjakE1a3laR3NocTZMWlZ3Xy1JU3ZhWmpnRVhROGdPMzlEUk5IcUJMZjZ0bXNiSFhLMHVCNXFLcFRmb21LNjZFbmVPQXUtWUlPTVl3QmpRdHBRZUtYY1U0RE1ybGN1RmhUWnBuMkl5cEhybGQ4d3M1MU9adzlqZ3ZzSDFDcDE5Mkg2V3RtdGhzVW8?oc=5",
-   "source": "PrimeXBT",
-   "lang": "en",
-   "time": "2026-12-22T07:02+08:00",
-   "categories": [
-    "Stellantis",
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "f27a041bf3",
-   "title": "LTN經濟通》中美汽車大戰 賓士躺著也中槍",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiTGtaOUw3dW82VFdqb2gyMUJoYzhEQktoVmxPejNHblJXZnJ1QWRrV01WSFNnWC1EOFVpU0poUzNkNGh5N0ZWRmw1MmUyU1dSVFJlbGZ5S2Y?oc=5",
-   "source": "自由時報",
-   "lang": "zh",
-   "time": "2026-12-22T07:00+08:00",
-   "categories": [
-    "其他"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "44dbafe87f",
-   "title": "2027 Subaru Crosstrek Rate Cut To 1.99% APR",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZzBFSEhWTC1RcUxuS1pENnA4MTdjNlltTlFKOXJxcGRaUEdSWnRfSXJDTHlYbE5MUXFUNGRVTGlXQTFKZUFUcE1EZ3BMamdwTVBHOXFWT21vUTNZMWhwSldWdXVoWTlsN1RYQXlvdHVIRG8tMEJlM09DZTNoclFsMXlHUWVfOGxmTkd4Vg?oc=5",
-   "source": "CarsDirect",
-   "lang": "en",
-   "time": "2026-12-22T06:41+08:00",
-   "via_search": true,
-   "categories": [
-    "其他"
-   ],
-   "forced_issues": [
-    "profit"
-   ],
-   "issues": [
-    "profit"
-   ]
-  },
-  {
-   "id": "d0fcc3cfac",
-   "title": "Ford Leads U.S. Automakers in 2026 Recalls With 100 Safety Campaigns",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQXdDNHBySWNha095elJRanNhdFhabENWa2lmcGo5b2tqUU5qZFEzUTZ0czFwb0R5UUtZYmJBZ2k3Wi1qUTJtVkJxWVZRb0pRU25TNWVubFJxcXBzZTlNZ2NaUnh2S1ltUFVnb09BbjVfdC03SWZaUnJzdWhqek14NGtieExDZFBIMFhjRW5kZkQ3NXEzQmJ6X0h2cXlKLW5QdFRxc3ZvWlRRQTdnWkNaNnN4UzNadFU4dG1nd2JSanltajVpcXc?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "lang": "en",
-   "time": "2026-12-22T06:32+08:00",
-   "categories": [
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "1db6f5d31e",
-   "title": "Stellantis Reportedly Plans to Raise U.S. Prices by at Least 2 Percent in January, Blaming AI-Driven Memory Chip Costs Even as Dealers Sit on Swollen Inventory - AutoSpies Auto News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPSF9TMHdFT1BLRWY5OGp6enpyYjMwX1p0T1oyOHF6NU16QUhRRU5tRjJQY1hrTzg3bWV5M2wwYk9JVEdzS2FLNHpIcjAwMVBDSUdybDlMREU0cXQ4RGxtLVFhSGd6OXBTMEd2bmo2Q2x6UXRUR1l0UEVhN3JmcnRlUUNVdDh3enZZUjhEUkliaFhxcVJhYmluVmNiVktUR2RPaEhPX29sazg4akU0Nll6ckNxV1E2WnAxeHBrQmx2aGRpTjRBMFdsQnJELTdCQkFycDhKUU5GQkFxeDhyVlIxcjBna2lmelRQMVZEa1dUTXlaQnBKaUVBdDc1MGdmUU1BVTdLRTNCRC15Z3UwNDdRWHVtZ3ZNTlpPVUg1am1DQmdudw?oc=5",
-   "source": "Auto Spies",
-   "lang": "en",
-   "time": "2026-12-22T06:22+08:00",
-   "categories": [
-    "Stellantis",
-    "座艙・SDV",
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "14925ef77b",
-   "title": "Stellantis Supplier Claims Former CEO Carlos Tavares 'Killed The Golden Goose' In America",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLW84bE9LVzB1ZWNlMjF3aXZoa3A3ZV9YXzhFaTBsbFZKMU9YYTZRd01KY1NVM2RJaVdFaUUwWjFiSHhtM1BaaWVLTHNyc205ZGxWeHhocjBocjB4ZjRNZnZYVHVzd0UzTXo3VHN5RGNLUnJNWFNWWWpDcDM3UXZIS2lVV1dXR3Uz?oc=5",
-   "source": "Motor1.com",
-   "lang": "en",
-   "time": "2026-12-22T06:21+08:00",
-   "categories": [
-    "Stellantis",
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "f3dc2fb925",
-   "title": "Stock Market Today, Dec. 21: Stellantis Rises as It Focuses on Core Business and May Raise U.S. Prices",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMDJHTmp3YS1NX3ZIT0dQQWVCb25uNml5LTU3UjNSazJ1NEVjRldNbE9VaWYzcEJLN2xvR2FQQS0xd2JsY3FtYmdvNVZFdkJqSFRtVXUzTm9za1Q5SEdkUmpZcXpUQUNxbHdMVkNDYmVkS2NUVFlzY3l5ZmhGdzZLOW95elRkSWdHZnVISTBUREpTbHJYTVVLcDZBUUpIbE5ZNnhqMWFuelplcWJ6ZXphdHV6UFhBTFVncXJ6SVN2VnVKTXVUWmJGR0NwRERYQ3JvejZEb1FWMHNHV0luMjhrWk5OWXdwWHRoNUUwV1Y0a20?oc=5",
-   "source": "The Motley Fool",
-   "lang": "en",
-   "time": "2026-12-22T06:09+08:00",
-   "categories": [
-    "Stellantis",
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "b57b773370",
-   "title": "Slate Auto selects battery supplier for electric trucks as production commences",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSzBxd2F1V1JkUmFMdU9MUVlFaDROWF9uZWMzRkpGQ2t4Z0VlM1NabV95LUhjbkFhUU1rVW5nTTVzRDRPbThyOXRKS05IVUkzeWxXY29ERlZZRHRaTzFUTXNiOW1idThnbFN3R0R6UkhaWm1oMGx5eV9wRXgtZTlnVzZzNU5Zb1YtaFVlVlh2b2ExX2dxN3hpbTh0Nk5heHFud2NUTEFRekR4SWRqenIxeHI1clA5LURmODY3ekFLbHdSRnd2?oc=5",
-   "source": "Inside INdiana Business",
-   "lang": "en",
-   "time": "2026-12-22T05:54+08:00",
-   "via_search": true,
-   "categories": [
-    "電池"
-   ],
-   "forced_issues": [
-    "ssb"
-   ],
-   "issues": [
-    "ssb"
-   ]
-  },
-  {
-   "id": "4ea8d70cd8",
-   "title": "Slate Wants To Sell EVs To The U.S. Military: Report",
-   "summary": "The EV startup could be looking to break into federal fleet sales.",
-   "link": "https://insideevs.com/news/819632/slate-pentagon-sell-ev-trucks/",
-   "source": "InsideEVs",
-   "lang": "en",
-   "time": "2026-12-22T05:52+08:00",
-   "categories": [
-    "其他"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "343486b6bf",
-   "title": "Kia takes its electric hatch to the dark side with the new Black Edition",
-   "summary": "Kia is taking its electric hatch to the dark side with two new blacked-out EV4 variants that turn up the attitude. more…",
-   "link": "https://electrek.co/2026/12/21/kia-takes-electric-hatch-dark-side-new-black-edition/",
-   "source": "Electrek",
-   "lang": "en",
-   "time": "2026-12-22T05:52+08:00",
-   "categories": [
-    "其他"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "0458bd3c53",
-   "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVzFZSUZrWUk5RGhGMTJSM05QekIzQXFHcHlucW9TbnhyZ2h4b0VMZTlBRDI0M3I3bzJsNkcxVTBZYTFCV1hFZHM3bzR0cHpaeDRUQWJ0a2hsX0RkUHdZWGl1RzJSd2RKTXhoVHBuajd0c29TaVpoTnBhZ2ZwUnc5ODhuOHQ2QnlyQ1NGRklhb2xoNkU3WkdDcEk2MmZ2b2R3Q3NtOQ?oc=5",
-   "source": "TechCrunch",
-   "lang": "en",
-   "time": "2026-12-22T05:31+08:00",
-   "categories": [
-    "其他"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "9750a01bcb",
-   "title": "Dodge returns to NASCAR in 2027, but Can financially troubled Stellantis stay the course?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNc3BVRGJkOURrNk5zMVJMeDgtTVg3dmR1bTZJSV9ocW5RWjJKTFZNU3g3Y3BlR3dkN3hlR21fR1lSLXRxOG9tXzc0OEk0SkhacERiU0VfQXY1c3ZOcjNkRUNld283LU5DOXNqTnd1RVRfVHNwUC1HLVBvVERBOWc4QXhqMzF2SEhmRnU5YV9LSUdfWmJNcHhlTkNmWkN0VFFUZDhZZWNNQ3ZCTW5zcktSTFRoNXlWWU55dGR3ZUhOYUNhb0ExdFIwMWthMmk2VlRfaFl6QU9nWlpzNjBabjd6ZTNtaDNTbm5LNjI0YVU4cHQxUFVBYWhiZEFuelNTODJkOFo1OVNn?oc=5",
-   "source": "Indiana Gazette Online",
-   "lang": "en",
-   "time": "2026-12-22T05:30+08:00",
-   "categories": [
-    "Stellantis",
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "eaf7089013",
-   "title": "Stellantis to Skip CES, Idle Nine North American Plants and Sell Copper Stake",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcTh1X2VuNzFlYlM1bG43bWk0Y0JkQm9YbnFCMXdVdHpYb1pPN29wNDhrdUpuTXJ5RDJMVDdlckRWLXZXNUdnZWg4ZFo4V3pvWU1BSHhfWmNlTFNKVGZqMVlCQ3RPbWUwRnQzVVB2MmN6Q3pPNjY2Mzdnc2JMYXpFa1J5eS01N05LVjg3aWdvNzUxUQ?oc=5",
-   "source": "Briefs Finance",
-   "lang": "en",
-   "time": "2026-12-22T05:30+08:00",
-   "categories": [
-    "Stellantis",
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "4a53cd690c",
-   "title": "Can a Potential Chinese Car Ban in the US Help Detroit Automakers?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY2sxY0xteFdNdndsMmxkTTJoTHdfTnRpNUM5b2NIUEN0c05zQUwzN0d0dFllMlFSVkhjVlliWUgyZXF0OGJWM3V4NFhhN2FaTktwa2k5TWJwaW1ab05KQWRVOUZNczh6bWVuMEFrWkFLZXNwUjQxQzFVMjl4UXlWamdyZURrY2JYOXp4alNBa0JhOUNwU01mZjBvdGg5Z0h1ZzBhNnE4YXdGQlVGOTdqckZfZUFTYkExdWZyei1hempvbkdfNjZ0S3lkRmI3VHhLb2wxX09JLU1kUzQyUHpKcjln?oc=5",
-   "source": "The Globe and Mail",
-   "lang": "en",
-   "time": "2026-12-22T05:18+08:00",
-   "categories": [
-    "其他"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "df02e24c14",
-   "title": "Market Chatter: Stellantis Pulls Out of CES 2027 Amid CEO Efforts to Cut Costs",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb1k5Q0w4WFp5YWFXOU9HZ1NiT0x5UlhTSm5UQ1VLQjJpUVJfeG1nMno0dk1Hd2JZYTc3bFVLX2JsVlMtSmlvM2F4QU1SOTZDOXk0ZGxFbmhSWkpaakdmSDlya1dVa0pQN25WXzVwZ0RHbmlUMlZLSWk5cEJfN3RiQ1hEUXNvUmpzSEJTSkZNMmc2ZkJGbDdHcWFfVkNIaWZNZEE?oc=5",
-   "source": "Moomoo",
-   "lang": "en",
-   "time": "2026-12-22T05:15+08:00",
-   "categories": [
-    "Stellantis",
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "8518021685",
-   "title": "Tesla Model Y retakes Europe sales lead from Dacia Sandero in November, adding tension to tight race",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ29zYm43Rl9ka1lQbkxRRUpSNnZoTXFRNUlFaUNqMTVsU0I3ajBCa1BiNlI2b1JRZDVIVzlkM09MNlNaM0ZKSUxmUDJXdGp0SGw5NjZzOXhHVkwyY203c0djY1RfazNuMHYyWTM0ZFpDbk5PdE1jWXZMNXM2dTJIYUk1aXlCWGc?oc=5",
-   "source": "Automotive News",
-   "lang": "en",
-   "time": "2026-12-22T05:03+08:00",
-   "categories": [
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "5c732b9a1f",
-   "title": "Europe sales rise 8% in November as EV demand surges, Chinese brands gain ground",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZHEzb1k1WmVMLW50YnRFdnZVYkVDRGVzcVR2c3hyUXU1NTc0ZGEzekNYY2ZObE9GQWlkNzZDMTZtbDV4SXZaeHY4RV9EcjEydGQ3c255NHpSR1Q3WEhXRkI5amxfaHh1SVcyM1NoeDY2b1AxX0xrTTl5aGhFcDZFOFd4NTE1dzBreWo4?oc=5",
-   "source": "Automotive News",
-   "lang": "en",
-   "time": "2026-12-22T04:49+08:00",
-   "categories": [
-    "其他"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "42fd92ed11",
-   "title": "Stellantis Pulls Out Of CES 2027 As Filosa Cuts Costs",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QUXN4NFYzRng3VFZRdVJPczVEejFUbzRrSHpQQkxWcU9MeF9tS1RJRmlzaHJIZmt4MUFRTlBfeDZNTUg1VE1Md1NvNG8tSklNQm5YQ1cyOXVmQjZCTVhpczYtTlhLMnJXNk9v?oc=5",
-   "source": "MoparInsiders",
-   "lang": "en",
-   "time": "2026-12-22T04:28+08:00",
-   "categories": [
-    "Stellantis",
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "2fab275b1b",
-   "title": "The 2027 Chevy Silverado EV starts at $65,000, unless you want 300+ miles of range",
-   "summary": "With the Ford F-150 Lightning gone, Chevy now has America’s most affordable full-size electric pickup. But you’ll have to pay more to get over 300 miles of ran…",
-   "link": "https://electrek.co/2026/12/21/the-chevy-silverado-ev-starts-at-65k-but-300-miles-costs-more/",
-   "source": "Electrek",
-   "lang": "en",
-   "time": "2026-12-22T04:15+08:00",
-   "categories": [
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "02df867918",
-   "title": "It's Official: Slate's $25,000 Electric Truck Just Went Into Production",
-   "summary": "Slate truck production is officially underway. The company says the first deliveries will start by the end of 2026.",
-   "link": "https://insideevs.com/news/819649/slate-ev-production-starts-indiana/",
-   "source": "InsideEVs",
-   "lang": "en",
-   "time": "2026-12-22T04:06+08:00",
-   "categories": [
-    "其他"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "4ae2d85093",
-   "title": "Capital One bets $993 million on Cars.com; CES 2027 preview",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUlRCVExWM0Y2bUdYTWh3djRnVGFia0VxQklLbTlMQXZWeWgyS2x3eDhHVFJ1dkZlNjRMMUtCMFZSMFVHWmpiRXFTNkN6SUVGMEd6YmIwWGcwYWlQT3JjZG9FODY3ZWlHeTFnbU5Va0NvSUJZOUR6dzZJTWJhWlkxc2RHZFVicm5pTDR6QTlXcWxyV3NQUC1pWGIyQk42N0Zy?oc=5",
-   "source": "Automotive News",
-   "lang": "en",
-   "time": "2026-12-22T03:55+08:00",
-   "categories": [
-    "其他"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "f7e0367238",
-   "title": "Stellantis N.V. Comments on Market Rumors",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpUVZqRlZSTDRITTg0T0xING56QWtyTml3X19RVXVvX3NGVVJvU0pBVWFZUDlqZWFMbW5SUm1jVFBDMG52MU9jVnFyZzE1TmdhQlUxTVZXdXYtb3M0eTRobVpNNGpSdmlKckhobVh2SXBYWVNmdDdB?oc=5",
-   "source": "Nasdaq",
-   "lang": "en",
-   "time": "2026-12-22T03:38+08:00",
-   "categories": [
-    "Stellantis",
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "e5c290d696",
-   "title": "Stellantis Had Big Plans For CES. Then It Abruptly Pulled Out",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Oa2d1N1ZvVEJJOGExREdMY3NCYWh2cFdOMWJGcVdNSV9ZS1pBMFE4QWhYODRxSi1xa1B4SjZsY3hscVRjYzk5MEdSNzJpODJLOG5YY3FKRmNqb1pDQ0FEeVRZcFpBelV5S0NIWjVENA?oc=5",
-   "source": "InsideEVs",
-   "lang": "en",
-   "time": "2026-12-22T03:37+08:00",
-   "categories": [
-    "Stellantis",
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "6c8bb4f837",
-   "title": "Denmark is the second country where *nobody* buys gas cars anymore",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUTZ1NUVIS2dCYzFkSWNSQ3FwYVh4a1ZkWlkwRTRzZWJYOWE1QXlncHFmemlUNThUbEtfOVRPNnJkWmF0SlVqZHJyRDVoUDI1OUQteWFfOEQtVUs0c0t6MC1pZTZIanllSlNBZ214dkZEeEN6VnF1cDN3bzlSUmRGWW8xaVBNTDBzMzl0elBpbVNYbnExX09YN1ZxdVk4eUg0M3dN?oc=5",
-   "source": "Electrek",
-   "lang": "en",
-   "time": "2026-12-22T03:29+08:00",
-   "categories": [
-    "其他"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "653b3d1616",
-   "title": "BYD edges Chery in November as Chinese brands double Europe sales",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9XcTE3S0hGU2RRMW0xeUJkcGsyWFBPY1hpV3VXdF9EN3pqbWJGbVZCOGdnRDVvbUpOY041d25PUzUwYmROdHdsYUR5RmFWQ3FvQmVqTjBhcnVwTWJTcUN1d3JnRTdyd1BqWWp1QXR4MWI3TU90bC1sU1JacUt2QQ?oc=5",
-   "source": "Automotive News",
-   "lang": "en",
-   "time": "2026-12-22T03:18+08:00",
-   "categories": [
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "3b3bfd2761",
-   "title": "Worldwide Auto Sales to Rise in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XMzZSeEdwTHhoU0tYalA1eVRTeVNuQXZlblJsSEpRN1U3WTF2dkIyb2NkRXZuSWJQd0NWb25OakJUb1N3T3JVUldoa213eFdDX1pVM1hnTnV6TXdCdDJLNTVIU3FxN0lhak9yM1F3ZEFsWmliVk9Icw?oc=5",
-   "source": "F&I and Showroom",
-   "lang": "en",
-   "time": "2026-12-22T03:06+08:00",
-   "categories": [
-    "其他"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "4bac8b4f00",
-   "title": "BMW’s cheapest electric SUV is getting an overhaul with more range and a high-tech interior",
-   "summary": "BMW is preparing to rework its smallest electric SUV from the ground up, bringing new batteries for more range, 800V charging, and a redesigned interior packed…",
-   "link": "https://electrek.co/2026/12/21/bmws-cheapest-electric-suv-overhaul-more-range-high-tech-interior/",
-   "source": "Electrek",
-   "lang": "en",
-   "time": "2026-12-22T02:14+08:00",
-   "categories": [
-    "電池"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "7b15de1d80",
-   "title": "英歐達成電動車原產地協議 暫緩10%關稅至2028年底",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNV0VrbUJObmRLeWwzSGprdTRHWlBMZ3RHejNwLUJoYTlWVk5CM3M2bUpfXzlfQXFFNFg2elNCdWYwZTAyamU1b2RMOHlnelpnbmcxNC1FZ0E2UGpLN1dNWk9HekNQLV9SWTJ3aHNESnBqSEY0NGhGWDdrZ1VDdnBOLW1OUkdSNzM2UGtUdFlKb1hMamNlR1NHSU4xSlpPZnc0RzBQcjBCWkhYWGFIUEhWbFdXTDh1d25pRmFFNW9ab0dDdFpwRDdYekxmRVJsbl8tMFdwNk5ZaE1fTFhVb1FFU0F1emNiVlFSU01ldTlkR25hY3V6T05VaXE0MzV1bTVjbFZiVE1qY2k1RUx2NWhZdElhaVFtbTdka1M4WlUwNGpZMW1QYzNVVjA0QzU1bTBvSkkyNjBMZTgtT3lKRjA3QXlR?oc=5",
-   "source": "Yahoo新聞",
-   "lang": "zh",
-   "time": "2026-12-22T02:04+08:00",
-   "categories": [
-    "供應鏈"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "822c5f8f3e",
-   "title": "歐盟與英國再延電動車關稅 盼減輕車廠負擔",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xd2RMVGtGT0M1cUdxRm5xV3lOdW1tckhZcDN0cF8ta2x6UThPQThRY2ZxNHdLUEx4U1M4eW9CVU1teUQ5VDlHTmlHTXk5N2tlM2s0Q01MRERfOUg5SjR4bVlrbm5zd9IBa0FVX3lxTFBBSFg2WXZNc0w1dmN4d29laTNaanpTRVpkdnZiU0FsVmFGSkpDNGNlSDY5VmFiZHR0NEM1M1A5THZqX3JzaGJMVE5lOVJSajFESU1MVERrRmhUNFhCV3M1QV9ubTZiZHVQQ0hz?oc=5",
-   "source": "自由時報",
-   "lang": "zh",
-   "time": "2026-12-22T02:00+08:00",
-   "via_search": true,
-   "categories": [
-    "供應鏈"
-   ],
-   "forced_issues": [
-    "ssb"
-   ],
-   "issues": [
-    "ssb"
-   ]
-  },
-  {
-   "id": "8595f2282a",
-   "title": "10 Findings From J.D. Power’s New-Car Quality Study in 2026",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcll2OTF4c0FhZDZ0bm53UmRjcUJ5UjlrS2dhbHMxLThMbUVzVGtfSkFMOFAyMl8wUHBBaTJpMVFjRXZ5c0tpbV9iTk5iaTFEQnRXb1owN0tfd2I0RlNUeGhRUEpxWUFoaTZfX29kWXBXNW9mNzVpRm5jRFUzQnNhOE9CR2RtaUhIb2pKMjd0RlRyMnhpZzhUUVdkTnotRTdmN1BqakRvbHRkLVVoWC1WTldLUm5WYXE0Qnc?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "lang": "en",
-   "time": "2026-12-22T01:37+08:00",
-   "categories": [
-    "其他"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "a7d44d4044",
-   "title": "Oil Crisis Supercharging EV Adoption Everywhere Except the US",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQjRkdFJGMTM0eGM2UW9zazZNai12T0ljT1pzaktOUDhFSnIxLXdXcGpHUWVVSk5pUjdZZlVzbHRRaVlYUjZrcHpoNFlMWGhJTkJRNk9ka1k1WTY5WmlLWFNVSjBXSzM5OFV5c2dNMjlvTDVyb1BaTGVfVW1iMzBid2FSM2JrODYtSVhiLUgxV1huSEdDdkk2LW0xX2F6RWVlTmh4N0NOOA?oc=5",
-   "source": "Gizmodo",
-   "lang": "en",
-   "time": "2026-12-22T00:50+08:00",
-   "categories": [
-    "其他"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "3006e8658a",
-   "title": "Kia’s electric vans are about to get even smarter",
-   "summary": "Kia has a much bigger plan for its electric vans that goes beyond hauling people or packages. more…",
-   "link": "https://electrek.co/2026/12/21/kias-electric-vans-smarter/",
-   "source": "Electrek",
-   "lang": "en",
-   "time": "2026-12-22T00:49+08:00",
-   "categories": [
-    "其他"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "9259bb3522",
-   "title": "Fiat Strada leaves competitors fighting for crumbs in Brazil’s 2026 sales race",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdTFCMU11SFVvNVpEbVZhX291R014WEwzWGFZcVphcE80TWhZNkpkbEFad0RwYmFRYl9FN3d6OWtpbzNOYWx0ZUQzZWp3cHZzSnpzdWwxb1Y4VUltLVhkanRmQlZPdHQ0VTBRZ1JZMGs1amo5U2VJQmVaWDBseUVDMWxhVWowSlFHLUFRelZuVnlERmpadTZLVVVyVXBFWXZWaVI4WGJYdFp0LWZUbndR?oc=5",
-   "source": "ClubAlfa.it",
-   "lang": "en",
-   "time": "2026-12-22T00:38+08:00",
-   "categories": [
-    "Stellantis"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "ed2b1ffb5b",
-   "title": "Stellantis Is Reportedly Planning to Raise Its Prices in the New Year Despite Slow Sales",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55QjZrLVFkMWhJVzU3SU01WUVPX2thcjJ4dG9iWU1aazhmbUdLWUZWaVU1ckNDbEc0ZlhkdHFEUmw0TlpwME1ZT2t1R3FPRm5CZUU2alpOX2hGYVVRSWxOYkp0U1F4U3Iza3gzRjI5aGV1TFZxZG1Bb1hWbExEUQ?oc=5",
-   "source": "Car and Driver",
-   "lang": "en",
-   "time": "2026-12-22T00:28+08:00",
-   "categories": [
-    "Stellantis",
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "fa80046cdf",
-   "title": "Rio Tinto buys Stellantis stake in McEwen Copper for $228M (MUX:NYSE)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeEJnUlNyczdHUzdlaWtpNU5ZRVR3NHRXeU81eEt2MzhPUkpzUzl2cUZPcVhSY3g3T3JFTnFrRlNYcWsxdlM0LVAtbDVsbGZUWTFXZnJvYUQ0ZXdpYWVKVTZRS0Uya0ItYTh4Yzk3S1lJY3lCZzdtTmtBTjZXcTJOYnlVNmE1YlFIaFNlNFE3eUFKdnROejZNS29jRQ?oc=5",
-   "source": "Seeking Alpha",
-   "lang": "en",
-   "time": "2026-12-22T00:17+08:00",
-   "categories": [
-    "Stellantis",
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "dfb32bb28d",
-   "title": "BMW's Electric Cars Are Helping Keep Its V8s Alive",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81SkZqN2l2Wkd3T0t2R28xUmNwb3p6WmRQalF0RVFVSFNtcmxybHpkbS1IUE45dU1KRTczWDhhUmhWY3RLb0RjNWZVY2VQNGoyUWxhUkU4RkdlbXFaN2h6dWY1Z21JLXhTaHZzX2FlLXJBcnNweU9zWWRFTzA?oc=5",
-   "source": "Motor1.com",
-   "lang": "en",
-   "time": "2026-12-22T00:17+08:00",
-   "categories": [
-    "其他"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "fd65886262",
-   "title": "Stellantis Exits EV Copper Bet, Sells McEwen Stake to Rio Tinto for $228M",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMC1uaEdJSEJ4LTZSeXpDaWtJc0U4SEdMOThHTHhsemJmZnFIQXRHT21jZVNXWVc2aXR2TTZaQmtubUhkRWdLNjVWcUtxOHpJVXRnMjJNeGlrSEotWlJaUXNpSy0zejZtM0JXOWsydTVyblhhVHBMc0IzZHgxd0p1dEFDMzVYUXJTdTdaYXN0eDV3TkljTWRfd2NNZ1VpOWFXTFpBd3VLZ254V3o2dGpjc2hB?oc=5",
-   "source": "Electric Vehicles",
-   "lang": "en",
-   "time": "2026-12-22T00:15+08:00",
-   "categories": [
-    "Stellantis",
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "2a156f2c88",
-   "title": "Stellantis wants future CES collaboration despite 2027 exit",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42NlB5R251dTJjWm82dndUeHFDZXVSYXR6Y3NiYzhqRVJYRFBqQ1hvMGtHWjFKbC1tZFBNTjRjamFCNm5aaU9IWXlmU2xEN3RHRk5wX3dkY3B4bU8yeXBzM1VWTWlFRFFYX2JzTmhaMi01UVdzaVktbTN6ZkIyMDg?oc=5",
-   "source": "Automotive News",
-   "lang": "en",
-   "time": "2026-12-22T00:09+08:00",
-   "categories": [
-    "Stellantis",
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "d646e0efc9",
-   "title": "Rising Chip Prices Could See Stellantis North America Raise Vehicle Prices in January 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWFB2ampuNHhpUHpiX2hmSlYwdkFhY2FrTkEzMkU4MEdtS00wU1lCQm5CZUpfTWM4MVMwOTVvVFo1WklIODc5bkQ1angtV0lUTlVZR3Q1VHphMWZkWUxsLVpxSmdvTm01aHkxUVY0WHE2Y3ZTU2xJM3JJTFl6VU44Vi1acU8yM1R5VnpqdEZTTXBpcmtweVQweHEtTjduMnMtUURDYVZiOHdSa3M?oc=5",
-   "source": "autoevolution",
-   "lang": "en",
-   "time": "2026-12-22T00:08+08:00",
-   "categories": [
-    "Stellantis",
-    "座艙・SDV",
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "f382a3b3fd",
-   "title": "The Manual Jeep Gladiator Is Probably Coming Back: Report",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT0JxSkM1NHY1MzB0NEpxV1piS09HSktBVjY2dmZwd0UxOTR2NER1RTJzYXo3TlM5UUlxR3JzcVdPcEpZU192bHVTS3ppMEtzSjhjV2ZQTUVSTkhiR0JMVkNaUnMyRXVnSk9JZ2JZQWt5SlJCN1cxMjl5RFdvYklnaWdsTEE?oc=5",
-   "source": "Motor1.com",
-   "lang": "en",
-   "time": "2026-12-21T23:46+08:00",
-   "categories": [
-    "Stellantis"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "e4df997f8e",
-   "title": "Lexus、Jeep、Infiniti | 車款比較結果",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNTAwcEpVNnF3ZFRMWTUyVm5kQWVvTnBFdW9GajdSTFRrelk4TnJoZlZiQ2dKRkhuaGRLVm9oWGtpbHFTdDRIOURhV2tOZTluNHRrdk1FdHFYMzc3ZEQ1YklDSVVsZzNCTDlsaUhnSXBwWWFTV1kxMUUzME42RW14ZVRR?oc=5",
-   "source": "Yahoo - 汽機車",
-   "lang": "zh",
-   "time": "2026-12-21T23:44+08:00",
-   "categories": [
-    "Stellantis"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "ef732c8761",
-   "title": "Stellantis drops out of CES.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSm81YUp1NHB5Qm40QWlYOWtXUExuTUdGSk92aDg2UTM1U05BSTYxcURUQWNBZnBhYUhnZUd6cmY4d2EwWF9LbjFoaUo5Q2Vrc0ZzZGhDSmMxRWd0RTh4YlNneGZuMkU3Skp3Y3VCSGZtR2FuaGZBQzkxNlMwUGZsNg?oc=5",
-   "source": "The Verge",
-   "lang": "en",
-   "time": "2026-12-21T23:44+08:00",
-   "categories": [
-    "Stellantis",
-    "車企動向"
-   ],
-   "via_search": false,
-   "forced_issues": [],
-   "issues": []
-  },
-  {
-   "id": "679c9b139b",
-   "title": "New Fiat Pulse and Fastback render previews cheaper Brazilian alternatives to the Grizzly",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ1RNWFdwbml3NTU3bWtOaEdhS0t4MHdOanZNT3l0Z3RmRHZ6U2ctOG1obkN6ZnlYRWlJLXJiNjhhcXUwOHpxbU1TS1FwaURJOEdvamdxSUF3c29GZUc1N0hsdGJCUFFOZm9FWVl5VWFHWmNqZGlLRjUzN1I4SFc0VXJzR1djRFJ0M203UGhUWFBPeVhMb05Eb3Z3MkFQdkR4ejY4VFNnd2gxb3pIMUY4TEF4azk5SkphRlV4WGM2NA?oc=5",
-   "source": "ClubAlfa.it",
-   "lang": "en",
-   "time": "2026-12-21T23:44+08:00",
-   "categories": [
-    "Stellantis"
    ],
    "via_search": false,
    "forced_issues": [],
