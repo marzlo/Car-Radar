@@ -1,27 +1,27 @@
 {
- "date": "2026-12-23",
- "generated": "2026-12-23T11:37+08:00",
+ "date": "2026-12-24",
+ "generated": "2026-12-24T08:31+08:00",
  "ai": false,
  "items": [
   {
-   "text": "價格殺進10 萬內，埃安這510km 純電新車，配置是真狂| 汽車",
-   "category": "車企動向",
+   "text": "鴻海深化電動車底盤布局，再注資德國 ZF 合資公司 5,500 萬歐元",
+   "category": "供應鏈",
    "news_ids": [
-    "707717a844"
+    "00d5e39895"
    ]
   },
   {
-   "text": "Nissan LEAF 2027年式美規發表11kW車載充電器縮短至7.5小時，美國售價3.5萬美元起｜CARNEWS",
-   "category": "電池",
-   "news_ids": [
-    "1d87ac2c06"
-   ]
-  },
-  {
-   "text": "小鵬汽車-W在廣州向公眾開放L4級自動駕駛Robotaxi服務 作者 Investing.com",
+   "text": "特斯拉向首位外部客戶交付Cybercab，頂住美安全審查推進自動駕駛",
    "category": "智駕",
    "news_ids": [
-    "bdbfa38c78"
+    "41d0310a96"
+   ]
+  },
+  {
+   "text": "You Can't Charge The Tesla Cybercab At Home. Here's The Workaround",
+   "category": "車企動向",
+   "news_ids": [
+    "8a18951aa2"
    ]
   }
  ]

@@ -2211,6 +2211,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "generated": "2026-12-24T08:31+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "鴻海深化電動車底盤布局，再注資德國 ZF 合資公司 5,500 萬歐元",
+     "category": "供應鏈",
+     "news_ids": [
+      "00d5e39895"
+     ]
+    },
+    {
+     "text": "特斯拉向首位外部客戶交付Cybercab，頂住美安全審查推進自動駕駛",
+     "category": "智駕",
+     "news_ids": [
+      "41d0310a96"
+     ]
+    },
+    {
+     "text": "You Can't Charge The Tesla Cybercab At Home. Here's The Workaround",
+     "category": "車企動向",
+     "news_ids": [
+      "8a18951aa2"
+     ]
+    }
+   ]
   }
  ]
 }
