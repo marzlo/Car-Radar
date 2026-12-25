@@ -1,13 +1,20 @@
 {
  "date": "2026-12-25",
- "generated": "2026-12-25T08:23+08:00",
+ "generated": "2026-12-25T11:20+08:00",
  "ai": false,
  "items": [
   {
-   "text": "比亞迪鎖定2030年進軍F1！傳有意收購小牛車隊或攜手Williams車隊",
+   "text": "傳聯手豐田開發油電引擎 日產汽車週四盤中飆漲逾14%",
    "category": "車企動向",
    "news_ids": [
-    "e7f8032a4b"
+    "d90474dd18"
+   ]
+  },
+  {
+   "text": "BYD to open 3,000th highway flash-charging station in northeast China, highlighting extreme-cold performance",
+   "category": "電池",
+   "news_ids": [
+    "f6560f3578"
    ]
   },
   {
@@ -15,13 +22,6 @@
    "category": "智駕",
    "news_ids": [
     "3a1bd71107"
-   ]
-  },
-  {
-   "text": "Stellantis shares are down about 71% this year as negative cash flow raises doubts about its 2027 recovery target.",
-   "category": "Stellantis",
-   "news_ids": [
-    "a1194adb47"
    ]
   }
  ]
