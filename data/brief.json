@@ -1,27 +1,27 @@
 {
- "date": "2026-12-24",
- "generated": "2026-12-24T11:40+08:00",
+ "date": "2026-12-25",
+ "generated": "2026-12-25T08:23+08:00",
  "ai": false,
  "items": [
   {
-   "text": "Zeekr starts pre-sales of refreshed 001, with launch and deliveries set for January 8",
-   "category": "電池",
-   "news_ids": [
-    "cdf4d05c31"
-   ]
-  },
-  {
-   "text": "美國電動車補貼退場變局 特斯拉市占逆升、二手車銷量估增26%",
+   "text": "比亞迪鎖定2030年進軍F1！傳有意收購小牛車隊或攜手Williams車隊",
    "category": "車企動向",
    "news_ids": [
-    "fc6269bc82"
+    "e7f8032a4b"
    ]
   },
   {
-   "text": "產業：電動車紅利退燒、機器人商機接棒，東元、富田-創、和大搶攻關節供應鏈",
-   "category": "供應鏈",
+   "text": "Tesla智慧輔助駕駛系統獲准在台路測，從在地驗證看智慧駕駛監理新階段",
+   "category": "智駕",
    "news_ids": [
-    "db38855502"
+    "3a1bd71107"
+   ]
+  },
+  {
+   "text": "Stellantis shares are down about 71% this year as negative cash flow raises doubts about its 2027 recovery target.",
+   "category": "Stellantis",
+   "news_ids": [
+    "a1194adb47"
    ]
   }
  ]
