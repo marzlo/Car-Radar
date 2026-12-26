@@ -2270,28 +2270,28 @@
   },
   {
    "date": "2026-12-26",
-   "generated": "2026-12-26T08:16+08:00",
+   "generated": "2026-12-26T11:19+08:00",
    "ai": false,
    "items": [
+    {
+     "text": "【自動駕駛】小鵬Robotaxi開放公眾預約廣州天河黃埔率先接單- 焦點新聞- 港人講地",
+     "category": "智駕",
+     "news_ids": [
+      "2a8f8422b2"
+     ]
+    },
+    {
+     "text": "車長僅2.53公尺年銷1.5萬輛！Fiat Topolino推敞篷版，英國約NT$40.1萬",
+     "category": "Stellantis",
+     "news_ids": [
+      "293fcc1671"
+     ]
+    },
     {
      "text": "Volvo出售比利時、中國兩座工廠，Geely接手生產主導權",
      "category": "供應鏈",
      "news_ids": [
       "f1ffe5a0e0"
-     ]
-    },
-    {
-     "text": "Tesla Cybercab禁商用載客 轉賣或罰5萬美元 停交月費恐停駛",
-     "category": "車企動向",
-     "news_ids": [
-      "1ae225d72e"
-     ]
-    },
-    {
-     "text": "〈車壇大小事〉Jeep攜手《復仇者聯盟：末日崛起》 車主與試乘送雙人電影票",
-     "category": "Stellantis",
-     "news_ids": [
-      "1cc65a624a"
      ]
     }
    ]
