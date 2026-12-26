@@ -1,27 +1,27 @@
 {
- "date": "2026-12-25",
- "generated": "2026-12-25T11:20+08:00",
+ "date": "2026-12-26",
+ "generated": "2026-12-26T08:16+08:00",
  "ai": false,
  "items": [
   {
-   "text": "傳聯手豐田開發油電引擎 日產汽車週四盤中飆漲逾14%",
+   "text": "Volvo出售比利時、中國兩座工廠，Geely接手生產主導權",
+   "category": "供應鏈",
+   "news_ids": [
+    "f1ffe5a0e0"
+   ]
+  },
+  {
+   "text": "Tesla Cybercab禁商用載客 轉賣或罰5萬美元 停交月費恐停駛",
    "category": "車企動向",
    "news_ids": [
-    "d90474dd18"
+    "1ae225d72e"
    ]
   },
   {
-   "text": "BYD to open 3,000th highway flash-charging station in northeast China, highlighting extreme-cold performance",
-   "category": "電池",
+   "text": "〈車壇大小事〉Jeep攜手《復仇者聯盟：末日崛起》 車主與試乘送雙人電影票",
+   "category": "Stellantis",
    "news_ids": [
-    "f6560f3578"
-   ]
-  },
-  {
-   "text": "Tesla智慧輔助駕駛系統獲准在台路測，從在地驗證看智慧駕駛監理新階段",
-   "category": "智駕",
-   "news_ids": [
-    "3a1bd71107"
+    "1cc65a624a"
    ]
   }
  ]
