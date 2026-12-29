@@ -1,27 +1,27 @@
 {
- "date": "2026-12-28",
- "generated": "2026-12-28T11:14+08:00",
+ "date": "2026-12-29",
+ "generated": "2026-12-29T11:04+08:00",
  "ai": false,
  "items": [
   {
-   "text": "零跑汽車5款純電動車聖誕促銷",
+   "text": "川普擬對加拿大汽車課50%關稅 美加車廠面臨斷鏈停工危機",
+   "category": "供應鏈",
+   "news_ids": [
+    "085f63582d"
+   ]
+  },
+  {
+   "text": "六成國民反對政府斥近5億元資助Stellantis 安省反對比例最高",
    "category": "Stellantis",
    "news_ids": [
-    "8c56611819"
+    "f5965147ed"
    ]
   },
   {
-   "text": "小鵬(09868.HK)極睿智芯與斯年智駕及均聯智行簽署三方戰略合作 推L4級重載物理AI解決方案",
-   "category": "智駕",
-   "news_ids": [
-    "8f5b3c4613"
-   ]
-  },
-  {
-   "text": "Toyota 經典新幹線 MPV 傳復活消息 設計師搶先打造預覽圖",
+   "text": "Nissan為何找Toyota合作Hybrid動力？產能與成本是日產的硬傷！重點是拿什麼去交換？",
    "category": "車企動向",
    "news_ids": [
-    "9ac43eaffb"
+    "22ec4be43e"
    ]
   }
  ]
