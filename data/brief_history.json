@@ -2379,6 +2379,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "generated": "2026-12-30T09:24+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "特斯拉370萬輛門把調查擴大 29起受困升級工程分析",
+     "category": "車企動向",
+     "news_ids": [
+      "1a0eccd022"
+     ]
+    },
+    {
+     "text": "美股：Alphabet旗下Waymo搶先特斯拉拿下賓州首張無人駕駛許可，週二股價收黑",
+     "category": "智駕",
+     "news_ids": [
+      "c413c5af22"
+     ]
+    },
+    {
+     "text": "Archer (ACHR): Stellantis Can Buy 16.5M Shares at 1 Cent",
+     "category": "Stellantis",
+     "news_ids": [
+      "230a46e385"
+     ]
+    }
+   ]
   }
  ]
 }
