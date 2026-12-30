@@ -1,27 +1,27 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-30T09:24+08:00",
+ "generated": "2026-12-30T11:43+08:00",
  "ai": false,
  "items": [
   {
-   "text": "特斯拉370萬輛門把調查擴大 29起受困升級工程分析",
-   "category": "車企動向",
-   "news_ids": [
-    "1a0eccd022"
-   ]
-  },
-  {
-   "text": "美股：Alphabet旗下Waymo搶先特斯拉拿下賓州首張無人駕駛許可，週二股價收黑",
-   "category": "智駕",
-   "news_ids": [
-    "c413c5af22"
-   ]
-  },
-  {
-   "text": "Archer (ACHR): Stellantis Can Buy 16.5M Shares at 1 Cent",
+   "text": "Stellantis appoints Harsh Chopra as APAC Brand Lead for Citroën and DS",
    "category": "Stellantis",
    "news_ids": [
-    "230a46e385"
+    "c0ca086e48"
+   ]
+  },
+  {
+   "text": "Volvo EX60有望來台挑戰BMW iX3！4.8m純電SUV、800V快充、最高693匹",
+   "category": "電池",
+   "news_ids": [
+    "70033c0ddb"
+   ]
+  },
+  {
+   "text": "昔被馬斯克嘲笑、今純電車銷售已奪冠 比亞迪副總裁：我不在乎",
+   "category": "車企動向",
+   "news_ids": [
+    "9097cb05b9"
    ]
   }
  ]
