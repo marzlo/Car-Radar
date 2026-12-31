@@ -2410,28 +2410,28 @@
   },
   {
    "date": "2026-12-31",
-   "generated": "2026-12-31T09:09+08:00",
+   "generated": "2026-12-31T11:51+08:00",
    "ai": false,
    "items": [
     {
-     "text": "Stellantis hands its last North American battery plants to Samsung SDI",
+     "text": "Stellantis to sell its stake in battery plant to Samsung for €760 million",
      "category": "Stellantis",
      "news_ids": [
-      "920e02dff7"
+      "1c0d094978"
      ]
     },
     {
-     "text": "大陸產經：中國整治內捲再出招，工信部赴比亞迪等車企及電池大廠督查",
-     "category": "電池",
+     "text": "特斯拉攻亞洲與中東三國 FSD自駕系統即將登陸泰馬與沙國",
+     "category": "智駕",
      "news_ids": [
-      "e9fa7bb363"
+      "436e193874"
      ]
     },
     {
-     "text": "「TOYOTA新跨界跑旅」重返日本！台灣有望回歸跟進",
+     "text": "Geely's Lynk & Co to launch first battery-swap model in 2027 following Nio partnership",
      "category": "車企動向",
      "news_ids": [
-      "610cff79db"
+      "93639800fc"
      ]
     }
    ]
