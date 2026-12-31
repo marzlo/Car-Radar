@@ -1,27 +1,27 @@
 {
- "date": "2026-12-30",
- "generated": "2026-12-30T11:43+08:00",
+ "date": "2026-12-31",
+ "generated": "2026-12-31T09:09+08:00",
  "ai": false,
  "items": [
   {
-   "text": "Stellantis appoints Harsh Chopra as APAC Brand Lead for Citroën and DS",
+   "text": "Stellantis hands its last North American battery plants to Samsung SDI",
    "category": "Stellantis",
    "news_ids": [
-    "c0ca086e48"
+    "920e02dff7"
    ]
   },
   {
-   "text": "Volvo EX60有望來台挑戰BMW iX3！4.8m純電SUV、800V快充、最高693匹",
+   "text": "大陸產經：中國整治內捲再出招，工信部赴比亞迪等車企及電池大廠督查",
    "category": "電池",
    "news_ids": [
-    "70033c0ddb"
+    "e9fa7bb363"
    ]
   },
   {
-   "text": "昔被馬斯克嘲笑、今純電車銷售已奪冠 比亞迪副總裁：我不在乎",
+   "text": "「TOYOTA新跨界跑旅」重返日本！台灣有望回歸跟進",
    "category": "車企動向",
    "news_ids": [
-    "9097cb05b9"
+    "610cff79db"
    ]
   }
  ]

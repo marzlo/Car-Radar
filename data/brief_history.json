@@ -2407,6 +2407,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "generated": "2026-12-31T09:09+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "Stellantis hands its last North American battery plants to Samsung SDI",
+     "category": "Stellantis",
+     "news_ids": [
+      "920e02dff7"
+     ]
+    },
+    {
+     "text": "大陸產經：中國整治內捲再出招，工信部赴比亞迪等車企及電池大廠督查",
+     "category": "電池",
+     "news_ids": [
+      "e9fa7bb363"
+     ]
+    },
+    {
+     "text": "「TOYOTA新跨界跑旅」重返日本！台灣有望回歸跟進",
+     "category": "車企動向",
+     "news_ids": [
+      "610cff79db"
+     ]
+    }
+   ]
   }
  ]
 }
