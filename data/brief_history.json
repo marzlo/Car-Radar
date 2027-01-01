@@ -2438,28 +2438,28 @@
   },
   {
    "date": "2027-01-01",
-   "generated": "2027-01-01T09:28+08:00",
+   "generated": "2027-01-01T11:59+08:00",
    "ai": false,
    "items": [
     {
-     "text": "美對加拿大汽車及零組件關稅將提高至35% 業界警告將造成「災難性」衝擊",
-     "category": "供應鏈",
-     "news_ids": [
-      "33afbb49f9"
-     ]
-    },
-    {
-     "text": "BYD Electronic says executive director held in criminal custody, matter unrelated to operations",
+     "text": "Tesla上海工廠364天產100萬輛 平均31秒一輛",
      "category": "車企動向",
      "news_ids": [
-      "b730522d1b"
+      "f7d67ab31d"
      ]
     },
     {
-     "text": "Nio Onvo drops 60-kWh option for L60 SUV, making 85-kWh battery standard across lineup",
-     "category": "電池",
+     "text": "Leapmotor delivers record 118,848 cars in December, topping 100,000 for sixth straight month",
+     "category": "Stellantis",
      "news_ids": [
-      "ab49a19600"
+      "194d54f929"
+     ]
+    },
+    {
+     "text": "2027全球車市估銷量微增產量降 車用晶片競爭每輛恐增近400美元",
+     "category": "座艙・SDV",
+     "news_ids": [
+      "80607433cc"
      ]
     }
    ]
