@@ -2435,6 +2435,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "generated": "2027-01-01T09:28+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "美對加拿大汽車及零組件關稅將提高至35% 業界警告將造成「災難性」衝擊",
+     "category": "供應鏈",
+     "news_ids": [
+      "33afbb49f9"
+     ]
+    },
+    {
+     "text": "BYD Electronic says executive director held in criminal custody, matter unrelated to operations",
+     "category": "車企動向",
+     "news_ids": [
+      "b730522d1b"
+     ]
+    },
+    {
+     "text": "Nio Onvo drops 60-kWh option for L60 SUV, making 85-kWh battery standard across lineup",
+     "category": "電池",
+     "news_ids": [
+      "ab49a19600"
+     ]
+    }
+   ]
   }
  ]
 }

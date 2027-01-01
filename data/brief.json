@@ -1,27 +1,27 @@
 {
- "date": "2026-12-31",
- "generated": "2026-12-31T11:51+08:00",
+ "date": "2027-01-01",
+ "generated": "2027-01-01T09:28+08:00",
  "ai": false,
  "items": [
   {
-   "text": "Stellantis to sell its stake in battery plant to Samsung for €760 million",
-   "category": "Stellantis",
+   "text": "美對加拿大汽車及零組件關稅將提高至35% 業界警告將造成「災難性」衝擊",
+   "category": "供應鏈",
    "news_ids": [
-    "1c0d094978"
+    "33afbb49f9"
    ]
   },
   {
-   "text": "特斯拉攻亞洲與中東三國 FSD自駕系統即將登陸泰馬與沙國",
-   "category": "智駕",
-   "news_ids": [
-    "436e193874"
-   ]
-  },
-  {
-   "text": "Geely's Lynk & Co to launch first battery-swap model in 2027 following Nio partnership",
+   "text": "BYD Electronic says executive director held in criminal custody, matter unrelated to operations",
    "category": "車企動向",
    "news_ids": [
-    "93639800fc"
+    "b730522d1b"
+   ]
+  },
+  {
+   "text": "Nio Onvo drops 60-kWh option for L60 SUV, making 85-kWh battery standard across lineup",
+   "category": "電池",
+   "news_ids": [
+    "ab49a19600"
    ]
   }
  ]
