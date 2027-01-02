@@ -1,27 +1,27 @@
 {
- "date": "2027-01-01",
- "generated": "2027-01-01T11:59+08:00",
+ "date": "2027-01-02",
+ "generated": "2027-01-02T09:20+08:00",
  "ai": false,
  "items": [
   {
-   "text": "Tesla上海工廠364天產100萬輛 平均31秒一輛",
-   "category": "車企動向",
-   "news_ids": [
-    "f7d67ab31d"
-   ]
-  },
-  {
-   "text": "Leapmotor delivers record 118,848 cars in December, topping 100,000 for sixth straight month",
+   "text": "Stellantis to Sell Indiana Battery Venture Stake to Samsung SDI for $812 Million",
    "category": "Stellantis",
    "news_ids": [
-    "194d54f929"
+    "0e5db9bf35"
    ]
   },
   {
-   "text": "2027全球車市估銷量微增產量降 車用晶片競爭每輛恐增近400美元",
-   "category": "座艙・SDV",
+   "text": "川普擬將加拿大汽車關稅升至35% 產業界批重創北美供應鏈",
+   "category": "供應鏈",
    "news_ids": [
-    "80607433cc"
+    "58a6798d1e"
+   ]
+  },
+  {
+   "text": "Autonomous Vehicles Use Lidar Sensors to Navigate Large Car Manufacturing Plant",
+   "category": "智駕",
+   "news_ids": [
+    "dc86ac193c"
    ]
   }
  ]

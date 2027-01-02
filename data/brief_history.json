@@ -2463,6 +2463,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "generated": "2027-01-02T09:20+08:00",
+   "ai": false,
+   "items": [
+    {
+     "text": "Stellantis to Sell Indiana Battery Venture Stake to Samsung SDI for $812 Million",
+     "category": "Stellantis",
+     "news_ids": [
+      "0e5db9bf35"
+     ]
+    },
+    {
+     "text": "川普擬將加拿大汽車關稅升至35% 產業界批重創北美供應鏈",
+     "category": "供應鏈",
+     "news_ids": [
+      "58a6798d1e"
+     ]
+    },
+    {
+     "text": "Autonomous Vehicles Use Lidar Sensors to Navigate Large Car Manufacturing Plant",
+     "category": "智駕",
+     "news_ids": [
+      "dc86ac193c"
+     ]
+    }
+   ]
   }
  ]
 }
